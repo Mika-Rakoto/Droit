@@ -10,9 +10,9 @@ sys.path.insert(0, HERE)
 from reportlab.pdfgen import canvas
 from pypdf import PdfReader, PdfWriter
 from engine.draw import Page, W, H
-from content import cours1_a, cours1_b, cours1_c
+from content import cours1_a, cours1_b, cours1_c, cours1_d
 
-MODULES = [cours1_a, cours1_b, cours1_c]          # ordre du cours
+MODULES = [cours1_a, cours1_b, cours1_c, cours1_d]          # ordre du cours
 START = 11                    # numéro de la première page nouvelle
 ORIGINAL = os.path.join(HERE, 'original', 'Droit_obligations_Noteshelf1.pdf')
 OUT = os.path.join(HERE, 'output')
