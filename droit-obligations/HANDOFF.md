@@ -36,7 +36,7 @@ des schémas et des logiques (flèches, pyramides, tableaux de comparaison, arbr
 Ordre de travail : suivre l'ordre du fichier (cours 1 d'abord, jusqu'au bout, puis 2, 3, 4, 5).
 
 ## Style du cahier (à reproduire exactement)
-- Pages de 420 x 896 pt, fond crème, quadrillage bleu pâle, marge rouge à gauche, numéro de page en bas à droite (« droit · N / total »).
+- Pages de 420 x 896 pt, fond crème, quadrillage bleu pâle, marge rouge à gauche, numéro de page en bas à droite (pages nouvelles : « droit · p. N », sans total car les 10 pages d'origine ne doivent pas être modifiées).
 - Polices manuscrites : Patrick Hand, Caveat Brush (titres), Kalam Regular et Bold, Indie Flower.
 - Composants vus dans l'original : pastille rouge de date, titre rouge souligné, numéros dans des cercles de couleur,
   mots-clés surlignés au feutre jaune ou en rouge gras, encadrés colorés à coins arrondis (rouge, orange, vert, bleu, violet),
@@ -60,13 +60,27 @@ droit-obligations/
 Si le script n'existe plus, refaire à la main : cloner `https://github.com/Mika-Rakoto/test` (ajouter le dépôt à la session avec l'outil `add_repo`, accès `push`),
 commit, `git push -u origin main`. Le message « push negotiation failed » est sans gravité.
 
+## Comment reprendre (mode d'emploi du moteur)
+- Dépendances : `pip install reportlab pypdf --break-system-packages`. Polices déjà dans `fonts/` (téléchargées depuis `raw.githubusercontent.com/google/fonts/main/ofl/...`).
+- `python build.py` régénère `output/suite.pdf` (pages nouvelles) et `output/Droit_obligations_complet.pdf` (10 pages originales + suite). Il affiche `y final` par page : < 40 = débordement.
+- Une page = une fonction `pNN(P)` dans `content/<module>.py`, listée dans `PAGES` ; le module est à ajouter dans `MODULES` de `build.py`. `START` (= 11) est le numéro de la première page nouvelle.
+- `engine/draw.py` fournit : `Page` (fond quadrillé, `pill`, `section`, `subtitle`, `para`, `bullets`, `pills` (étiquettes), `card`, `duo` (deux cartes + VS), `postit`, `letter` (feuille blanche), `eq3` (équation A + B = C), `arrow`, `label`, `chip`, `stick` (bonhomme), `rrect`), et les balises de texte `red() blue() green() orange() purple() mark()`.
+- Zone utile : x de 28 à 392 (largeur 364), de y = 850 jusqu'à ~45 (pied de page à y = 22). Curseur vertical : `P.y`.
+- Piège : ne pas utiliser les caractères Unicode exotiques (flèches, exposants) dans les polices manuscrites ; dessiner les flèches avec `P.arrow`.
+- Piège shell : `sh` ne développe pas `{a,b}` ; faire des `mkdir -p` séparés. Contrôle visuel : `pdftoppm -r 60 -f 11 -l 15 -png output/Droit_obligations_complet.pdf /tmp/prev` puis regarder les images.
+
 ## État d'avancement
 - [x] Sources et PDF original déposés dans le dépôt
-- [ ] Polices récupérées (fonts/)
-- [ ] Moteur de rendu (engine/) : fond, titres, encadrés, post-it, flèches, schémas
-- [ ] Cours 1 : suite à partir de « Section 3 : Les sources des obligations »
+- [x] Polices récupérées (fonts/)
+- [x] Moteur de rendu (engine/draw.py) : fond, titres, encadrés, duo, post-it, flèches, bonhommes, schémas (radial, colonnes, arbre de décision)
+- [x] Cours 1, pages 11 à 20 (`content/cours1_a.py` p.11-15, `cours1_b.py` p.16-17, `cours1_c.py` p.18-20) : sources des obligations (p.11), définition du contrat (p.12), éléments essentiels (p.13), classifications (p.14), 2e partie : 4 conditions de validité + capacité (p.15), consentement et vices (p.16), objet, cause licite, forme (p.17), négociation et offre (p.18), acceptation et conclusion (p.19), Schéma n° 1 des étapes de formation (p.20)
+- [ ] Cours 1, suite : **reprendre à « TROISIÈME PARTIE : LES PRINCIPAUX CONTRATS D'AFFAIRES »** (ligne 291 de `sources/cours_complet.txt`, Chapitre I : les contrats liés à la circulation des biens), puis Chapitre II (l.335), rédaction d'un contrat simple (l.481), inexécution du contrat (l.543) etc. Prochain module à créer : `content/cours1_d.py` (pages à partir de p.21), à ajouter dans `MODULES` de `build.py`.
+- [ ] Fiche « À retenir » de fin de chapitre (cadres colorés comme p.10 de l'original) pour la 2e partie
 - [ ] Cours 2, 3, 4, 5
 - [ ] Assemblage final et contrôle visuel de toutes les pages
 
 ## Journal (ajouter une ligne par étape poussée)
 - Base du projet créée : sources, PDF original, ce fichier.
+- Moteur de rendu + build.py + polices ; pages 11 à 15 du cours 1 générées et contrôlées visuellement (PDF complet : 15 pages).
+- Pages 16-17 (consentement et vices, objet, cause, forme) ajoutées dans `content/cours1_b.py` ; ajout de `Page.pills` ; PDF complet : 17 pages.
+- Pages 18-20 (négociation, offre, acceptation, conclusion, schéma n° 1) dans `content/cours1_c.py` ; ajout de `Page.letter`, `Page.eq3` et retour à la ligne dans `Page.pills` ; PDF complet : 20 pages.
