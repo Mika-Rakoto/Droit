@@ -1,0 +1,3021 @@
+Matière : Initiation aux Droits 
+Domaine : Droit des affaires
+Pays d’étude : Madagascar
+INTRODUCTION GÉNÉRALE
+Dans la vie quotidienne, nous concluons des contrats presque tous les jours. Lorsqu'un 
+commerçant achète des marchandises auprès d'un fournisseur, lorsqu'une entreprise confie la 
+construction d'un bâtiment à un entrepreneur ou lorsqu'une personne loue un local pour exercer 
+une activité commerciale, des engagements juridiques naissent entre les parties. Ces 
+engagements ne reposent pas uniquement sur la confiance. Ils sont encadrés par des règles de 
+droit qui déterminent les droits et les obligations de chacun.
+Le droit des contrats et des obligations occupe donc une place importante dans la vie 
+économique. Il permet de sécuriser les échanges, de prévenir les conflits et de déterminer les 
+conséquences lorsqu'une personne ne respecte pas ses engagements.
+À Madagascar, l'un des textes fondamentaux en la matière est la Loi n° 66-003 du 2 
+juillet 1966 relative à la théorie générale des obligations, souvent appelée LTGO. Cette loi 
+a notamment été modifiée et complétée par la Loi n° 2015-036 du 3 février 2016. Il faut 
+également tenir compte des dispositions pertinentes du Code civil malgache et des lois spéciales 
+applicables à chaque type de contrat.
+Référence principale : Loi n° 66-003 du 2 juillet 1966 relative à la théorie générale des 
+obligations, Journal officiel de la République malgache, n° 486 du 9 juillet 1966. Le texte et 
+son historique législatif peuvent être consultés sur la plateforme juridique Lexxika.
+Objectifs du cours
+À la fin de ce cours, l'étudiant doit être capable de :
+• définir le contrat et l'obligation ;
+• distinguer les différentes catégories d'obligations et de contrats ;
+• identifier les conditions de formation d'un contrat valable ;
+• reconnaître les principaux contrats utilisés dans les affaires ;
+• comprendre le rôle des clauses contractuelles ;
+• identifier les conséquences de l'inexécution d'un contrat ;
+• analyser une situation concrète et proposer une solution juridique argumentée.
+PREMIÈRE PARTIE : LES NOTIONS FONDAMENTALES DU DROIT DES 
+CONTRATS ET DES OBLIGATIONS
+CHAPITRE I : LA NOTION D'OBLIGATION
+Section 1 : Définition de l'obligation
+
+1. Définition juridique
+L'article premier de la Loi n° 66-003 du 2 juillet 1966 définit l'obligation comme un lien de 
+droit en vertu duquel une personne est juridiquement tenue envers une autre de fournir une 
+prestation ou de s'abstenir d'accomplir un acte.
+En termes simples, une obligation est un engagement que le droit reconnaît et dont 
+l'exécution peut être exigée dans les conditions prévues par la loi.
+Deux personnes interviennent généralement dans ce rapport juridique.
+• Le créancier : la personne qui peut exiger l'exécution de l'obligation.
+• Le débiteur : la personne qui doit exécuter l'obligation.
+2. Exemple pratique
+Un commerçant de Toliara achète des marchandises auprès d'un fournisseur pour un montant 
+de 2 000 000 ariary.
+Le fournisseur s'engage à livrer les marchandises. Le commerçant s'engage à payer le prix 
+convenu.
+Dans cette opération :
+• le fournisseur est créancier du prix ;
+• le fournisseur est débiteur de l'obligation de livraison ;
+• le commerçant est débiteur du prix ;
+• le commerçant est créancier de l'obligation de livraison.
+À retenir : une même personne peut être créancière d'une obligation et débitrice d'une autre.
+Section 2 : Les principales catégories d'obligations
+1. L'obligation de donner
+Dans la présentation classique du droit civil, l'obligation de donner correspond à l'engagement 
+de transférer un droit, notamment un droit de propriété.
+Exemple : un vendeur s'engage à transférer la propriété d'une machine à l'acheteur.
+Attention : le transfert de propriété et la remise matérielle du bien sont deux questions 
+différentes. Leur régime dépend notamment du contrat et des dispositions légales applicables.
+2. L'obligation de faire
+C'est l'engagement d'accomplir une prestation.
+
+Exemples :
+• un informaticien développe un logiciel pour une entreprise ;
+• un entrepreneur construit un magasin ;
+• un consultant réalise une étude de marché.
+3. L'obligation de ne pas faire
+C'est l'engagement de s'abstenir d'accomplir un acte déterminé.
+Exemple : un prestataire s'engage, dans les limites permises par la loi, à ne pas divulguer les 
+informations confidentielles de son client.
+Section 3 : Les sources des obligations
+Selon l'article 2 de la LTGO, l'obligation peut notamment avoir pour source un acte juridique 
+ou un fait juridique.
+1. L'acte juridique
+Il s'agit d'une manifestation de volonté destinée à produire des effets juridiques.
+Exemple : un contrat de vente conclu entre deux commerçants.
+2. Le fait juridique
+Il s'agit d'un événement ou d'un comportement auquel la loi attache des conséquences 
+juridiques, même si ces conséquences n'ont pas nécessairement été recherchées.
+Exemple : une personne cause un dommage à la marchandise d'autrui par sa faute. Une 
+obligation de réparation peut naître si les conditions légales de la responsabilité sont réunies.
+Référence : Loi n° 66-003 du 2 juillet 1966, articles 1 et 2.
+
+CHAPITRE II : LA NOTION DE CONTRAT
+Section 1 : Définition du contrat
+Le contrat est un accord de volontés entre deux ou plusieurs personnes destiné à produire des 
+effets juridiques.Il peut notamment créer des obligations, modifier des obligations existantes ou 
+y mettre fin. L'article 63 de la LTGO distingue le contrat ou la convention, qui naît de l'accord 
+des volontés de deux ou plusieurs personnes, de l'engagement unilatéral de volonté.Pour 
+comprendre cette définition, prenons un exemple : une entreprise de construction souhaite 
+acheter du ciment auprès d'un fournisseur. Les deux parties discutent du prix, de la quantité et 
+du délai de livraison. Elles finissent par accepter les mêmes conditions. Leur accord peut former 
+un contrat dès lors que les conditions légales de validité sont réunies.
+Section 2 : Les éléments essentiels d'un contrat
+Un contrat comporte généralement plusieurs éléments.
+1. Les parties contractantes
+Ce sont les personnes physiques ou morales qui concluent le contrat.
+Exemple : une société commerciale et un fournisseur.
+2. Le consentement
+Les parties doivent exprimer une volonté de s'engager qui respecte les exigences légales.
+3. L'objet du contrat
+Il correspond à l'opération envisagée et aux prestations promises.
+Exemple : la livraison de 500 sacs de ciment.
+4. La contrepartie ou le but de l'engagement
+Le contrat doit satisfaire aux conditions prévues par le droit applicable, notamment en ce qui 
+concerne la licéité de l'opération et, lorsque le régime juridique applicable l'exige, sa cause.
+5. Les modalités d'exécution
+Les parties précisent, selon les besoins, le prix, le délai, le lieu de livraison, les conditions de 
+paiement et les autres modalités de leur engagement.
+
+Section 3 : Les classifications des contrats
+Il existe plusieurs catégories de contrats. Ces classifications permettent de comprendre leur 
+fonctionnement juridique.
+1. Le contrat synallagmatique et le contrat unilatéral
+Le contrat synallagmatique fait naître des obligations réciproques entre les parties.
+Exemple : dans une vente, le vendeur doit livrer le bien et l'acheteur doit payer le prix.
+Le contrat unilatéral, au sens de cette classification, fait naître une obligation à la charge d'une 
+partie sans engagement réciproque de même nature de l'autre partie.
+Exemple : une donation peut présenter ce caractère lorsque les conditions légales sont réunies.
+Attention : un contrat unilatéral reste un contrat. Il ne doit pas être confondu avec un acte 
+unilatéral.
+2. Le contrat à titre onéreux et le contrat à titre gratuit
+Un contrat est à titre onéreux lorsque chaque partie procure un avantage à l'autre en 
+contrepartie de celui qu'elle reçoit.
+Exemple : une entreprise paie un consultant pour réaliser une mission.
+Un contrat est à titre gratuit lorsqu'une partie procure un avantage à l'autre sans recevoir de 
+contrepartie équivalente.
+Exemple : une donation.
+3. Le contrat commutatif et le contrat aléatoire
+Dans un contrat commutatif, les avantages attendus par les parties sont considérés comme 
+équivalents lors de la conclusion du contrat.
+Dans un contrat aléatoire, les avantages ou les pertes dépendent d'un événement incertain.
+Exemple : certains contrats d'assurance présentent un caractère aléatoire.
+4. Le contrat consensuel et le contrat solennel
+Le contrat consensuel se forme, en principe, par le seul échange des consentements, sans 
+formalité particulière imposée pour sa validité.
+Le contrat solennel nécessite une forme particulière prévue par la loi pour être valable.
+
+Il existe également des contrats réels dont la formation exige, selon leur régime juridique, la 
+remise d'une chose.
+À retenir : un écrit n'est pas toujours une condition de validité du contrat, mais il constitue 
+souvent un moyen essentiel de preuve. Certains contrats exigent toutefois un écrit ou une autre 
+formalité particulière.
+DEUXIÈME PARTIE : LA FORMATION DU CONTRAT
+CHAPITRE I : LES CONDITIONS DE VALIDITÉ DU CONTRAT
+Section 1 : Les quatre conditions fondamentales
+L'article 64 de la LTGO énonce quatre conditions essentielles à la formation du contrat :
+1. La capacité de contracter ;
+2. La volonté des parties ;
+3. Un objet certain ;
+4. Une cause licite.
+La validité peut également dépendre du respect de formes prévues par la loi.
+Ces conditions doivent être examinées avant de conclure qu'un contrat est valable.
+Section 2 : La capacité de contracter
+1. Définition
+La capacité de contracter est l'aptitude juridique d'une personne à conclure valablement un 
+contrat.
+L'article 65 de la LTGO pose le principe selon lequel toute personne peut valablement 
+contracter si la loi ne la déclare pas incapable de le faire.
+Certaines personnes peuvent toutefois être soumises à des règles particulières de représentation 
+ou d'assistance.
+2. Exemple
+Un commerçant souhaite vendre des marchandises appartenant à sa société. Il faut 
+vérifier qu'il dispose du pouvoir nécessaire pour engager cette société. Le simple fait de 
+travailler dans l'entreprise ne lui donne pas automatiquement le pouvoir de signer tous les 
+contrats en son nom. Pour une société commerciale, il convient notamment de vérifier les règles 
+de représentation applicables, les statuts et les pouvoirs du signataire.
+
+Référence : LTGO, articles 64 à 66.
+Section 3 : Le consentement des parties
+1. Définition
+Le consentement est l'accord de volonté des parties sur le contrat qu'elles souhaitent conclure. 
+Pour être valable, il doit respecter les exigences légales. Il ne doit pas être obtenu par un procédé 
+qui vicie la volonté. L'article 67 de la LTGO dispose que le contrat se forme par la rencontre 
+des volontés des parties.
+2. Les vices du consentement
+Trois notions doivent être étudiées : l'erreur, la violence et le dol.
+A. L'erreur
+L'erreur consiste à se tromper sur un élément de la situation ou du contraToute erreur ne rend 
+pas automatiquement le contrat invalide. Elle doit présenter les caractéristiques exigées par la 
+loi. Selon l'article 70 de la LTGO, l'erreur peut vicier la volonté lorsqu'elle est déterminante et 
+porte sur un élément essentiel du contrat ou considéré comme tel par les parties. Le texte précise 
+également que l'erreur ne doit pas être inexcusable. Exemple : une entreprise achète une 
+machine en croyant, sur la base d'informations déterminantes, qu'elle possède une capacité de 
+production particulière, alors que cette caractéristique essentielle fait défaut. Il faut examiner 
+les faits et les conditions légales avant de conclure à la nullité du contrat.
+B. La violence
+La violence consiste à obtenir le consentement d'une personne par une contrainte injuste. 
+L'article 73 de la LTGO envisage notamment la violence physique, pécuniaire ou morale. 
+Exemple : un fournisseur menace injustement un commerçant afin de l'obliger à signer un 
+engagement qu'il n'aurait pas accepté librement.
+C. Le dol
+Le dol correspond, dans le droit des contrats, à des manœuvres ou à une tromperie ayant 
+déterminé le consentement d'une partie. Exemple : un vendeur dissimule volontairement une 
+information essentielle sur une machine afin de pousser l'acheteur à conclure la vente. La 
+qualification juridique dépend des faits et des conditions prévues par les textes applicables.
+Références : LTGO, articles 67 à 74, à lire dans leur ensemble.
+Section 4 : L'objet du contrat
+
+L'objet correspond à l'opération contractuelle et aux prestations auxquelles les parties 
+s'engagent. Il doit satisfaire aux conditions imposées par le droit applicable, notamment quant
+à sa détermination et à sa licéité. Exemple : un contrat prévoit la livraison de 200 sacs de riz de 
+qualité déterminée, à un prix convenu. Les parties doivent pouvoir identifier ce qui est promis. 
+Une description imprécise peut créer des difficultés au moment de l'exécution.
+Autre exemple : un contrat portant sur la vente d'une marchandise dont le commerce est interdit 
+ne peut pas être traité comme un contrat ordinaire valable.
+Section 5 : La cause licite
+La LTGO mentionne la cause licite parmi les conditions de validité du contrat. Dans le cadre 
+de ce cours, on peut retenir simplement qu'il faut examiner la justification juridique de 
+l'engagement et le but de l'opération, selon le régime applicable. Exemple : un contrat ne peut 
+pas valablement organiser une opération destinée à contourner une interdiction légale. Il faut 
+toutefois éviter de confondre la cause avec le simple motif personnel d'une partie. Son 
+appréciation dépend des règles applicables et des circonstances de l'opération.
+Section 6 : La forme du contrat
+L'article 64 de la LTGO précise que la validité d'un contrat peut être subordonnée au respect de 
+formes prévues par la loi. Dans la pratique, les contrats d'affaires sont souvent établis par écrit 
+afin de préciser les engagements et de faciliter leur preuve.
+Un contrat écrit devrait notamment indiquer :
+• l'identité des parties ;
+• l'objet de l'accord ;
+• le prix ou la rémunération ;
+• les modalités de paiement ;
+• les délais d'exécution ;
+• les obligations de chaque partie ;
+• la date et les signatures, selon les exigences applicables.
+Exemple : une entreprise qui commande régulièrement des marchandises auprès d'un 
+fournisseur a intérêt à formaliser les conditions de vente dans un contrat ou dans des documents 
+contractuels cohérents.
+
+CHAPITRE II : LES ÉTAPES DE FORMATION DU CONTRAT
+Section 1 : La négociation
+La négociation est la phase pendant laquelle les parties discutent des conditions de leur futur 
+accord.
+Elles peuvent notamment négocier :
+• le prix ;
+• la quantité ;
+• la qualité ;
+• les délais ;
+• le mode de paiement ;
+• les garanties ;
+• les conditions de livraison.
+Exemple : une entreprise de Toliara souhaite acheter 1 000 bouteilles d'huile auprès d'un 
+fournisseur d'Antananarivo. Elle négocie le prix, le transport et les modalités de règlement. À 
+cette étape, il faut distinguer les simples discussions d'un engagement juridiquement formé. 
+Tout dépend notamment des échanges intervenus et des règles applicables.
+
+Section 2 : L'offre
+L'offre est une proposition de contracter qui présente les éléments nécessaires pour que le 
+destinataire puisse l'accepter.Exemple : Un fournisseur écrit à un commerçant : « Je vous 
+propose de vous vendre 500 sacs de ciment à 32 000 ariary le sac, livraison comprise à Toliara, 
+pour une livraison au plus tard le 15 novembre. » Selon son contenu et les circonstances, cette 
+proposition peut constituer une offre contractuelle.
+Section 3 : L'acceptation
+L'acceptation est la manifestation de volonté par laquelle le destinataire accepte l'offre. Si le 
+commerçant répond qu'il accepte les conditions proposées, les volontés peuvent se rencontrer. 
+En revanche, s'il répond qu'il accepte uniquement à un prix inférieur, sa réponse peut constituer 
+une nouvelle proposition plutôt qu'une acceptation pure et simple.
+Section 4 : La conclusion du contrat
+Le contrat se forme lorsque les volontés se rencontrent conformément aux règles applicables et 
+que les conditions de validité sont réunies. Il faut néanmoins vérifier les exigences particulières 
+relatives à la forme, à la capacité, à la représentation et aux contrats concernés.
+SCHÉMA N° 1 : LES ÉTAPES DE FORMATION DU CONTRAT
+Schéma à reproduire au tableau
+ NÉGOCIATION
+ |
+ v
+ OFFRE
+ |
+ v
+ ACCEPTATION
+ |
+ v
+RENCONTRE DES VOLONTÉS
+ |
+ v
+VÉRIFICATION DES CONDITIONS
+ DE VALIDITÉ
+
+ |
+ v
+ CONTRAT VALABLE
+ |
+ v
+EXÉCUTION DES OBLIGATIONS
+ à quel moment les parties sont-elles juridiquement engagées ?
+Réponse : lorsque le contrat est formé conformément aux règles applicables. Il faut notamment 
+déterminer si l'offre a été valablement acceptée et si les conditions de validité sont réunies.
+TROISIÈME PARTIE : LES PRINCIPAUX CONTRATS D'AFFAIRES
+CHAPITRE I : LES CONTRATS LIÉS À LA CIRCULATION DES BIENS
+Section 1 : Le contrat de vente
+1. Définition
+Le contrat de vente est un contrat par lequel un vendeur s'engage à transférer un bien à un 
+acheteur, qui s'engage à payer le prix convenu. Le régime juridique de la vente dépend 
+notamment de la nature du bien, de la qualité des parties et de la réglementation applicable.
+2. Les obligations du vendeur
+Le vendeur doit notamment respecter les obligations qui lui incombent en vertu du contrat et 
+des textes applicables. Il peut s'agir :
+• de délivrer le bien convenu ;
+• de respecter les caractéristiques convenues ;
+• de respecter les garanties légalement ou contractuellement applicables.
+3. Les obligations de l'acheteur
+L'acheteur doit notamment :
+• payer le prix selon les modalités convenues ;
+
+• prendre livraison du bien dans les conditions prévues ;
+• respecter les autres obligations résultant du contrat.
+4. Exemple pratique
+Une société commerciale de Toliara achète 300 sacs de riz à un grossiste pour un montant total 
+de 12 000 000 ariary. Le contrat doit préciser la quantité, la qualité du riz, le prix, le lieu de 
+livraison et la date prévue. Si seulement 200 sacs sont livrés, il faut examiner les stipulations 
+du contrat et les règles applicables afin de déterminer les droits de l'acheteur.
+Section 2 : Le contrat de fourniture
+Le contrat de fourniture organise la livraison de biens, ponctuellement ou de manière répétée, 
+selon les conditions convenues. Exemple : un restaurant conclut un accord avec un fournisseur 
+pour recevoir chaque semaine des produits alimentaires. Les clauses importantes concernent la 
+quantité, la qualité, le prix, les délais, les commandes, les conditions de réception et les 
+conséquences d'une livraison non conforme.
+Section 3 : Le contrat de bail commercial
+Le bail commercial permet à une personne d'utiliser un local pour exercer une activité dans les 
+conditions définies par le contrat et la loi. Exemple : un commerçant loue un magasin pour 
+vendre des vêtements.
+Le bail doit préciser notamment :
+• l'identité du bailleur et du locataire ;
+• la désignation du local ;
+• le montant du loyer ;
+• la durée et les modalités de renouvellement ;
+• la répartition des charges ;
+• les conditions d'utilisation du local.
+NB : à Madagascar, les règles applicables aux baux commerciaux doivent être vérifiées en 
+fonction de la législation spéciale en vigueur et de la situation du local. Il ne suffit pas de 
+consulter uniquement les règles générales des obligations.
+CHAPITRE II : LES CONTRATS DE PRESTATION ET D'ORGANISATION DES 
+AFFAIRES
+Section 1 : Le contrat de prestation de services
+1. Définition
+
+Le contrat de prestation de services est un accord par lequel un prestataire s'engage à fournir un 
+service à un client, généralement contre rémunération . 
+Exemples :
+• un consultant réalise une étude ;
+• un informaticien crée un site internet ;
+• une entreprise assure la maintenance d'équipements ;
+• un cabinet réalise une mission comptable.
+2. Les obligations des parties
+Le prestataire doit exécuter la mission prévue au contrat conformément à ses engagements. Le 
+client doit notamment payer la rémunération convenue selon les modalités applicables. Il faut 
+préciser la nature de la mission, les délais, les livrables attendus, les conditions de paiement et 
+les éventuelles limites de responsabilité.
+Section 2 : Le contrat de mandat
+Le mandat est un contrat par lequel une personne donne à une autre le pouvoir d'accomplir un 
+acte juridique en son nom et pour son compte, dans les limites du pouvoir accordé. Exemple : 
+une entreprise autorise une personne à négocier et à signer certains contrats pour elle. Il faut 
+distinguer le mandat de la simple prestation de services : le prestataire n'a pas automatiquement 
+le pouvoir de représenter son client. Les pouvoirs du mandataire doivent être déterminés avec 
+précision.
+Section 3 : Le contrat de transport
+Le contrat de transport organise le déplacement de personnes ou de marchandises dans les 
+conditions prévues par les règles applicables. Exemple : une entreprise de Toliara confie à un 
+transporteur l'acheminement de marchandises vers Antananarivo. Le contrat ou les documents 
+de transport peuvent préciser :
+• la nature des marchandises ;
+• le lieu de départ et la destination ;
+• le délai ;
+• le prix ;
+• les responsabilités respectives ;
+• les documents nécessaires.
+Les règles spéciales du transport doivent être examinées selon le mode utilisé : routier, maritime 
+ou aérien.
+
+Section 4 : Le contrat de sous-traitance
+La sous-traitance intervient lorsqu'une entreprise confie à une autre l'exécution d'une partie des 
+travaux ou des prestations qu'elle doit réaliser. Exemple : une entreprise chargée de construire 
+un bâtiment confie l'installation électrique à une entreprise spécialisée. Le contrat doit 
+notamment préciser les travaux confiés, les délais, les prix, les exigences de qualité et les 
+conditions de réception. Il faut vérifier les règles particulières applicables au secteur concerné.
+Section 5 : Le contrat de société
+Le contrat de société organise la participation de plusieurs personnes à un projet commun, selon 
+les conditions prévues par la loi. Il doit être étudié en tenant compte de la législation malgache 
+relative aux sociétés commerciales, notamment la Loi n° 2003-036 du 30 janvier 2004 relative 
+aux sociétés commerciales, sous réserve des modifications et textes applicables à vérifier.
+Ce contrat ou les statuts déterminent notamment :
+• l'organisation de la société ;
+• les apports ;
+• les règles de fonctionnement ;
+• les pouvoirs des dirigeants ;
+• les droits des associés ;
+• les conditions de prise de décision.
+Il faut distinguer le contrat de société du contrat de travail et du contrat de prestation de services 
+: ils n'ont pas le même objet ni le même régime juridique.
+QUATRIÈME PARTIE : LES CLAUSES DU CONTRAT
+CHAPITRE I : LA STRUCTURE D'UN CONTRAT
+Section 1 : Les clauses d'identification
+Ces clauses permettent d'identifier les parties. Elles doivent préciser, selon le cas :
+• le nom ou la dénomination sociale ;
+• l'adresse ;
+• les informations d'identification pertinentes ;
+• la qualité du signataire ;
+• les pouvoirs de représentation.
+Pour une société, il est utile de vérifier les informations d'immatriculation et les pouvoirs de la 
+personne qui signe.
+
+Section 2 : La clause d'objet
+La clause d'objet décrit précisément ce que les parties souhaitent réaliser. Exemple :
+« Le présent contrat a pour objet la fourniture de 500 sacs de ciment de 50 kilogrammes chacun, 
+conformément aux caractéristiques convenues entre les parties. » Une clause d'objet imprécise 
+peut provoquer des désaccords sur ce qui devait être livré ou exécuté.
+Section 3 : La clause de prix
+Elle indique le montant à payer et les modalités de calcul de la rémunération. Elle doit préciser, 
+selon les besoins :
+• le prix unitaire ;
+• le prix total ;
+• la monnaie de paiement ;
+• les taxes applicables ;
+• les éventuelles révisions de prix ;
+• les frais supplémentaires.
+Exemple :
+« Le prix convenu est de 32 000 ariary par sac, soit 16 000 000 ariary pour 500 sacs, hors frais 
+supplémentaires expressément prévus au contrat. »
+Section 4 : La clause de paiement
+Elle précise les modalités de règlement. Elle peut notamment fixer :
+• un paiement comptant ;
+• un acompte ;
+• plusieurs échéances ;
+• le mode de paiement ;
+• les documents nécessaires au règlement.
+Exemple :
+« L'acheteur versera un acompte de 30 % à la commande et règlera le solde après livraison, 
+selon les modalités définies au présent contrat. »
+Les modalités doivent être rédigées clairement pour éviter les contestations.
+Section 5 : La clause de délai
+Elle fixe la date ou la période pendant laquelle une obligation doit être exécutée.
+
+Exemple :
+« Le fournisseur s'engage à livrer les marchandises au plus tard le 15 novembre 2026. »
+Il est préférable de préciser si le délai est impératif, quelles circonstances peuvent justifier son 
+adaptation et quelles conséquences peuvent résulter d'un retard.
+Section 6 : La clause de livraison et de réception
+Elle précise le lieu de livraison, les modalités de transport et la procédure de vérification des 
+marchandises.
+Exemple : « La livraison aura lieu dans les locaux de l'acheteur à Toliara. Un bon de livraison 
+sera établi lors de la remise des marchandises. L'acheteur pourra vérifier la quantité et l'état 
+apparent des biens dans les conditions prévues au contrat. »
+Section 7 : La clause de confidentialité
+Elle impose aux parties de protéger certaines informations échangées dans le cadre de leur 
+relation contractuelle. Elle doit préciser les informations concernées, les personnes autorisées à 
+y accéder, la durée de l'obligation et ses éventuelles exceptions légales.
+Section 8 : La clause de responsabilité
+Elle précise les conséquences de certains manquements contractuels, dans les limites autorisées 
+par la loi. Sa rédaction doit être attentive aux règles impératives, aux éventuelles interdictions 
+et aux droits qui ne peuvent pas être écartés par convention.
+Section 9 : La clause pénale
+La clause pénale prévoit à l'avance une somme ou une sanction contractuelle déterminée en cas 
+d'inexécution ou de retard, selon les conditions prévues par le droit applicable.
+Exemple : « En cas de retard imputable au fournisseur, une pénalité de 0,5 % du montant des 
+marchandises livrées en retard pourra être appliquée par semaine de retard, dans la limite prévue 
+au contrat et sous réserve des dispositions légales applicables. » Cette clause doit être rédigée 
+avec prudence. Sa validité et ses effets dépendent du régime juridique applicable.
+Section 10 : La clause de force majeure
+Elle traite des événements qui peuvent empêcher l'exécution du contrat. Elle doit être articulée 
+avec les règles légales applicables. La simple mention d'un événement ne suffit pas toujours à 
+libérer une partie de ses obligations. Il convient de préciser, lorsque cela est pertinent, les 
+obligations d'information, les mesures de limitation du dommage et les conséquences sur les 
+délais ou la poursuite du contrat.
+
+Section 11 : La clause de règlement des différends
+Elle précise la manière dont les parties souhaitent traiter les conflits. Elle peut prévoir une 
+tentative de règlement amiable ou une médiation, lorsque cela est approprié. Une clause 
+attributive de juridiction ou une clause compromissoire doit respecter les règles applicables. Il 
+ne faut pas considérer qu'une clause permet toujours de choisir librement n'importe quelle 
+juridiction ou tout mode d'arbitrage.
+Section 12 : La clause de résiliation
+Elle précise les conditions dans lesquelles le contrat peut prendre fin avant le terme prévu, 
+lorsque le régime applicable le permet.
+Elle peut notamment prévoir une procédure de notification, un délai de régularisation et les 
+conséquences financières de la rupture.
+Il faut distinguer la résiliation, la résolution et les autres causes d'extinction du contrat selon 
+leur régime juridique.
+CHAPITRE II : COMMENT RÉDIGER UN CONTRAT SIMPLE ?
+Prenons l'exemple d'un commerçant qui achète des marchandises auprès d'un fournisseur.
+Le contrat doit permettre de répondre à six questions essentielles :
+1. Qui contracte ?
+2. Qu'est-ce qui doit être fourni ?
+3. Quel est le prix ?
+4. Quand et où la prestation doit-elle être exécutée ?
+5. Comment le paiement sera-t-il effectué ?
+6. Que se passe-t-il si l'une des parties ne respecte pas ses engagements ?
+SCHÉMA N° 2 : LES ÉLÉMENTS D'UN CONTRAT
+Schéma à reproduire au tableau
+ CONTRAT
+ |
+ +-------------+-------------+
+ | | |
+ v v v
+ PARTIES OBJET PRIX
+ | | |
+
+ +-------------+-------------+
+ |
+ v
+ MODALITÉS D'EXÉCUTION
+ |
+ +-----------+-----------+
+ | | |
+ v v v
+ DÉLAIS PAIEMENT LIVRAISON
+ |
+ v
+ CLAUSES PARTICULIÈRES
+ |
+ v
+ SIGNATURES ET FORMALITÉS
+ SI ELLES SONT REQUISES
+Ce schéma représente la structure pratique d'un contrat. Il ne signifie pas que tous ces éléments 
+ont exactement le même statut juridique : certains sont des conditions de validité, d'autres sont 
+des modalités utiles à la bonne exécution de l'accord.
+CINQUIÈME PARTIE : LES EFFETS DU CONTRAT ET L'INEXÉCUTION
+CHAPITRE I : LES EFFETS DU CONTRAT
+Section 1 : La force obligatoire
+L'article 123 de la LTGO prévoit que le contrat légalement formé s'impose aux parties au même 
+titre que la loi. Les parties doivent l'exécuter de bonne foi, dans le sens qu'elles ont entendu lui 
+donner.
+En pratique, une partie ne peut pas décider arbitrairement de ne plus respecter ses engagements 
+simplement parce qu'elle a changé d'avis.
+Exemple : un acheteur qui a valablement conclu un contrat de vente ne peut pas, en principe, 
+refuser de payer le prix convenu uniquement parce qu'il a trouvé un autre fournisseur moins 
+cher.
+Il faut toutefois tenir compte des règles légales qui permettent, dans certaines circonstances, de 
+modifier ou de mettre fin au contrat.
+Section 2 : La bonne foi
+La bonne foi impose aux parties de respecter les exigences applicables à leur relation 
+contractuelle.
+
+Dans la pratique, cela suppose notamment de ne pas tromper volontairement son partenaire, de 
+respecter les engagements pris et d'agir conformément aux exigences légales.
+Section 3 : L'effet relatif du contrat
+En principe, le contrat organise les droits et obligations de ceux qui y sont parties.
+Une personne étrangère au contrat ne devient pas automatiquement débitrice de ses obligations.
+Il existe toutefois des mécanismes juridiques particuliers, notamment la représentation et la 
+stipulation pour autrui, qui doivent être étudiés selon les règles applicables.
+CHAPITRE II : L'INEXÉCUTION DU CONTRAT
+Section 1 : La notion d'inexécution
+L'inexécution désigne le fait de ne pas respecter une obligation contractuelle, de l'exécuter 
+tardivement ou de manière non conforme.
+Exemples :
+• un fournisseur ne livre pas les marchandises ;
+• un acheteur ne paie pas le prix ;
+• un prestataire remet un travail qui ne correspond pas aux caractéristiques convenues.
+Section 2 : Les conséquences possibles
+Selon la nature du manquement et les conditions prévues par la loi, plusieurs mécanismes 
+peuvent être envisagés.
+1. L'exécution de l'obligation
+Le créancier peut, lorsque les conditions légales sont réunies, demander que l'obligation soit 
+exécutée.
+Exemple : un acheteur réclame la livraison des marchandises prévues au contrat.
+2. La résolution ou la résiliation
+Selon la nature du contrat et le régime applicable, le contrat peut prendre fin en raison de 
+l'inexécution.
+Il faut examiner les conditions légales, les clauses du contrat et, le cas échéant, les formalités 
+nécessaires.
+
+3. Les dommages-intérêts
+Lorsqu'une responsabilité contractuelle est établie et que les conditions légales sont réunies, la 
+partie lésée peut demander réparation du préjudice subi.
+Exemple : un retard de livraison imputable au fournisseur cause un dommage démontrable à 
+l'acheteur.
+La réparation dépend notamment des règles applicables, du préjudice établi et du lien entre le 
+manquement et le dommage.
+4. L'exception d'inexécution
+Dans certaines situations, une partie peut suspendre sa propre prestation lorsque l'autre partie 
+n'exécute pas l'obligation qui lui incombe.
+Cette possibilité n'est pas automatique : elle doit être appréciée au regard du contrat et des 
+conditions légales.
+Référence : LTGO, dispositions relatives aux effets des contrats, à leur inexécution et à la 
+responsabilité contractuelle.
+SCHÉMA N° 3 : LE MÉCANISME DE L'INEXÉCUTION
+ CONTRAT VALABLE
+ |
+ v
+ OBLIGATION À EXÉCUTER
+ |
+ v
+ INEXÉCUTION CONSTATÉE
+ |
+ v
+ EXAMEN DU CONTRAT ET DE LA LOI
+ |
+ +------+------+
+ | |
+ v v
+ EXÉCUTION FIN DU CONTRAT
+ DEMANDÉE SI LES CONDITIONS
+ | SONT RÉUNIES
+ v |
+ SI PRÉJUDICE v
+ ÉTABLI : CONSÉQUENCES
+ RÉPARATION JURIDIQUES
+
+ ÉVENTUELLE
+SIXIÈME PARTIE : ÉTUDES DE CAS PRATIQUES
+Les cas suivants sont fictifs. Ils permettent de vérifier la compréhension des règles étudiées.
+CAS PRATIQUE N° 1 : LE RETARD DE LIVRAISON
+Énoncé
+Une entreprise de Toliara commande 200 sacs de ciment auprès d'un fournisseur 
+d'Antananarivo.
+Le contrat prévoit :
+• un prix total de 7 000 000 ariary ;
+• une livraison au plus tard le 10 novembre 2026 ;
+• un paiement du solde après livraison.
+Le 20 novembre, les marchandises ne sont toujours pas livrées. Le fournisseur explique qu'il a 
+rencontré des difficultés d'organisation.
+L'acheteur souhaite connaître ses droits.
+Questions
+1. Existe-t-il un contrat entre les parties ?
+2. Quelle obligation le fournisseur devait-il exécuter ?
+3. Peut-on constater une inexécution ?
+4. Quels recours l'acheteur peut-il envisager ?
+Corrigé
+1. L'existence du contrat
+Si l'offre a été valablement acceptée et que les conditions légales de validité sont réunies, un 
+contrat a été formé.
+2. L'obligation du fournisseur
+Le fournisseur devait livrer les 200 sacs de ciment dans le délai prévu.
+3. L'inexécution
+
+À la date du 20 novembre, le délai contractuel est dépassé. Les faits permettent donc de 
+constater un retard de livraison, sous réserve des stipulations applicables et d'éventuelles 
+circonstances juridiquement pertinentes.
+4. Les recours possibles
+L'acheteur peut notamment demander l'exécution de l'obligation et examiner les autres recours 
+permis par la loi et le contrat.
+Il doit également vérifier les clauses relatives au retard, à la mise en demeure, à la force majeure 
+et à la résolution éventuelle.
+Des dommages-intérêts peuvent être envisagés si les conditions de la responsabilité 
+contractuelle sont réunies et si un préjudice réparable est établi.
+Fondement juridique : LTGO, dispositions relatives aux effets des contrats, à l'inexécution et 
+à la responsabilité contractuelle.
+CAS PRATIQUE N° 2 : LE CONSENTEMENT VICIÉ
+Énoncé
+Un commerçant achète une machine destinée à produire des jus de fruits.
+Le vendeur lui affirme que la machine peut produire 500 bouteilles par jour. Cette 
+caractéristique constitue un élément déterminant de la décision d'achat.
+Après la livraison, le commerçant découvre que la capacité réelle est beaucoup plus faible. Il 
+apprend également que le vendeur connaissait cette différence.
+Le commerçant souhaite contester le contrat.
+Questions
+1. Quel élément de formation du contrat pose problème ?
+2. Quelle qualification juridique peut être envisagée ?
+3. Le contrat est-il automatiquement nul ?
+Corrigé
+1. L'élément concerné
+Le consentement de l'acheteur peut être en cause, car il s'est engagé sur la base d'une 
+information déterminante.
+
+2. La qualification juridique
+Selon les preuves et les circonstances, les faits peuvent révéler un dol, notamment si le vendeur 
+a volontairement trompé l'acheteur.
+L'erreur sur une caractéristique essentielle peut également être examinée, compte tenu des 
+conditions prévues par la LTGO.
+3. La validité du contrat
+Le contrat n'est pas automatiquement nul sur la seule base des affirmations de l'acheteur. Il faut 
+établir les faits et vérifier les conditions légales permettant de contester sa validité.
+Les preuves peuvent notamment comprendre le contrat, les messages échangés, les documents 
+techniques et les témoignages recevables.
+Fondement juridique : LTGO, articles 67 à 74, notamment les dispositions relatives à l'erreur 
+et à la violence, ainsi que les règles applicables au dol.
+CAS PRATIQUE N° 3 : LE CONTRAT ORAL
+Énoncé
+Deux commerçants conviennent oralement de la vente de 100 cartons de savon pour un montant 
+de 2 500 000 ariary.
+Le vendeur affirme avoir livré les marchandises. L'acheteur reconnaît l'accord, mais soutient 
+qu'il n'a reçu que 60 cartons.
+Aucun contrat écrit n'a été signé.
+Questions
+1. L'absence d'écrit signifie-t-elle nécessairement qu'il n'existe aucun contrat ?
+2. Quel est le principal problème juridique ?
+3. Comment les parties peuvent-elles établir les faits ?
+Corrigé
+1. L'existence du contrat
+L'absence d'un écrit ne signifie pas automatiquement que le contrat n'existe pas. Certains 
+contrats peuvent être formés oralement, sous réserve des exigences légales applicables.
+
+2. Le problème principal
+Le différend porte notamment sur la preuve de la quantité réellement livrée.
+3. Les moyens de preuve
+Il faut examiner les règles de preuve applicables, la nature du contrat et les circonstances.
+Les bons de livraison, factures, échanges écrits, reçus, témoignages et autres éléments 
+recevables peuvent être pertinents.
+Il ne faut toutefois pas affirmer que tous ces moyens seront nécessairement recevables ou 
+suffisants dans toutes les situations.
+Fondement juridique : LTGO, dispositions relatives à la preuve des obligations civiles et aux 
+actes sous seing privé.
+CAS PRATIQUE N° 4 : LA CLAUSE PÉNALE
+Énoncé
+Une entreprise confie à un prestataire la réalisation d'un site internet pour un prix de 4 000 000 
+ariary.
+Le contrat prévoit une date de livraison et une pénalité en cas de retard imputable au prestataire.
+Le site est livré trois semaines après la date prévue. Le prestataire explique que le retard est dû 
+à une mauvaise organisation interne.
+Le client demande l'application de la pénalité.
+Questions
+1. Quelle clause est concernée ?
+2. Quels éléments faut-il vérifier ?
+3. La pénalité est-elle nécessairement due ?
+Corrigé
+1. La clause concernée
+Il s'agit de la clause pénale prévue en cas de retard.
+2. Les vérifications nécessaires
+
+Il faut examiner la rédaction de la clause, le délai prévu, les conditions de calcul de la pénalité 
+et les règles légales applicables.
+Il faut également vérifier si le retard est imputable au prestataire et si des circonstances 
+particulières affectent l'application de la clause.
+3. L'application de la pénalité
+Elle dépend du contrat et du régime juridique applicable. La seule existence d'un retard ne suffit 
+pas toujours à trancher toutes les questions relatives à son application.
+Fondement juridique : LTGO, dispositions relatives à l'inexécution du contrat, à la 
+responsabilité contractuelle et aux conventions relatives à cette responsabilité.
+SEPTIÈME PARTIE : EXERCICES D'APPLICATION
+Exercice 1 : Questions de cours
+Répondez brièvement aux questions suivantes.
+1. Définissez l'obligation.
+2. Quelle est la différence entre un créancier et un débiteur ?
+3. Quelles sont les quatre conditions essentielles de formation du contrat énoncées à 
+l'article 64 de la LTGO ?
+4. Distinguez le contrat synallagmatique du contrat unilatéral.
+5. Qu'est-ce qu'un vice du consentement ?
+6. Quelle est l'utilité d'une clause de livraison ?
+7. Quelle différence existe-t-il entre l'exécution et l'inexécution du contrat ?
+8. Pourquoi est-il important de conserver les preuves d'une relation contractuelle ?
+Exercice 2 : Vrai ou faux
+Indiquez si chaque affirmation est vraie ou fausse, puis justifiez votre réponse.
+1. Tous les contrats doivent obligatoirement être écrits.
+2. Une personne peut être à la fois créancière et débitrice.
+3. Un contrat valable doit respecter les conditions légales de formation.
+4. Un retard de livraison peut constituer une inexécution contractuelle.
+5. Toute erreur entraîne automatiquement la nullité du contrat.
+6. Une clause contractuelle peut écarter toutes les dispositions légales.
+7. Un contrat de prestation de services doit préciser la mission confiée.
+8. La preuve d'un contrat peut soulever des difficultés même lorsque les parties 
+reconnaissent son existence.
+Corrigé indicatif
+
+1. Faux. Certains contrats peuvent être conclus sans écrit, mais des formalités particulières 
+sont parfois exigées.
+2. Vrai. Dans une vente, le vendeur peut être créancier du prix et débiteur de la livraison.
+3. Vrai. Les conditions de validité doivent être respectées.
+4. Vrai. Il faut examiner le délai, le contrat et les circonstances.
+5. Faux. L'erreur doit satisfaire aux conditions légales.
+6. Faux. Les clauses contractuelles doivent respecter les règles impératives applicables.
+7. Vrai. La définition de la mission aide à déterminer les engagements de chacun.
+8. Vrai. Les parties peuvent être en désaccord sur le contenu ou l'exécution de leur accord.
+HUITIÈME PARTIE : SYNTHÈSE DU COURS
+1. Les notions à retenir
+L'obligation : lien juridique entre un créancier et un débiteur.
+Le contrat : accord de volontés destiné à produire des effets juridiques.
+Le consentement : accord de volonté des parties.
+La capacité : aptitude juridique à contracter.
+L'objet : opération ou prestation sur laquelle porte le contrat.
+La cause licite : condition mentionnée par la LTGO, qui doit être étudiée selon le régime 
+juridique applicable.
+La clause contractuelle : disposition qui précise un aspect de l'accord entre les parties.
+L'inexécution : non-respect d'une obligation contractuelle.
+La responsabilité contractuelle : régime juridique permettant, lorsque les conditions légales 
+sont réunies, d'obtenir réparation du préjudice résultant de l'inexécution.
+2. Le tableau récapitulatif
+Notion Explication simple Exemple
+Obligation Engagement juridiquement 
+reconnu Payer une dette
+Créancier Celui qui peut réclamer 
+l'exécution Le vendeur qui réclame le prix
+Débiteur Celui qui doit exécuter 
+l'obligation L'acheteur qui doit payer
+
+Contrat de vente Échange d'un bien contre un 
+prix Vente de marchandises
+Contrat de 
+prestation Réalisation d'un service Création d'un site internet
+Consentement Accord de volonté Acceptation d'une offre
+Dol Tromperie déterminante du 
+consentement
+Dissimulation volontaire d'une 
+caractéristique essentielle
+Clause pénale Sanction contractuelle prévue à 
+l'avance
+Pénalité de retard
+Inexécution Obligation non respectée Marchandises non livrées
+DommagesintérêtsRéparation pécuniaire d'un 
+préjudice Indemnisation d'une perte démontrée
+3. Les schémas essentiels à reproduire
+Les étudiants doivent être capables de reproduire trois schémas :
+Schéma 1 : Formation du contrat
+Négociation → Offre → Acceptation → Rencontre des volontés → Vérification des conditions 
+de validité → Exécution.
+Schéma 2 : Structure du contrat
+Parties → Objet → Prix → Délais → Paiement → Clauses particulières → Formalités requises.
+Schéma 3 : Inexécution du contrat
+Contrat valable → Obligation non respectée → Examen du contrat et de la loi → Recherche du 
+recours approprié → Exécution, fin du contrat ou réparation selon les conditions applicables.
+NEUVIÈME PARTIE : LES TEXTES JURIDIQUES À CONNAÎTRE
+Il est important de ne pas attribuer toutes les règles du droit des contrats à un seul texte. La 
+LTGO pose les règles générales, mais certains contrats sont également soumis à des dispositions 
+spéciales.
+1. Loi n° 66-003 du 2 juillet 1966 relative à la théorie générale des obligations
+C'est la référence principale du présent cours.
+Elle traite notamment :
+• de la notion d'obligation ;
+
+• des actes juridiques ;
+• de la formation du contrat ;
+• des conditions de validité ;
+• des effets des contrats ;
+• de leur inexécution ;
+• de la responsabilité contractuelle ;
+• de la preuve des obligations civiles.
+Le texte a été modifié et complété, notamment par la Loi n° 2015-036 du 3 février 2016. Il faut 
+donc consulter une version consolidée avant toute utilisation juridique pratique.
+Texte à consulter : Loi n° 66-003 du 2 juillet 1966 — texte intégral et historique.
+2. Le Code civil malgache
+Le Code civil malgache contient également des dispositions relatives aux contrats et aux 
+obligations.
+Il convient de consulter les dispositions pertinentes selon le type de contrat et la question 
+juridique étudiée.
+Une attention particulière doit être portée aux anciennes dispositions du Code civil conservées 
+dans le droit malgache et à leur articulation avec la LTGO.
+Source de consultation : Code civil de Madagascar — notice juridique et texte.
+3. La législation sur les sociétés commerciales
+Pour les contrats impliquant une société commerciale, il faut également examiner les règles 
+relatives à sa constitution, à sa représentation et aux pouvoirs de ses dirigeants.
+La Loi n° 2003-036 du 30 janvier 2004 relative aux sociétés commerciales constitue une 
+référence à consulter, en vérifiant les textes modificatifs et les dispositions applicables à la 
+situation étudiée.
+4. Les lois spéciales
+Selon le contrat, d'autres textes peuvent être applicables, notamment en matière de :
+• bail commercial ;
+• transport ;
+• travail ;
+• banque ;
+• assurance ;
+• consommation ;
+
+• marchés publics ;
+• sociétés commerciales.
+L'article 10 de la loi n° 66-003 précise d'ailleurs que la théorie générale des obligations ne 
+déroge pas aux lois spéciales, aux règles particulières concernant les contrats spéciaux et aux 
+règles ou usages régissant les relations commerciales.
+Conséquence pratique : avant de résoudre un cas, il faut identifier le type de contrat, 
+rechercher la règle générale, puis vérifier si une disposition spéciale s'applique.
+CONCLUSION GÉNÉRALE
+Le droit des contrats et des obligations constitue une base essentielle du droit des affaires. Il 
+permet de comprendre comment les engagements naissent, comment ils doivent être exécutés 
+et quelles conséquences peuvent résulter de leur inexécution.
+À Madagascar, la Loi n° 66-003 du 2 juillet 1966 relative à la théorie générale des obligations 
+constitue un texte central. Son application doit cependant être articulée avec les dispositions 
+pertinentes du Code civil malgache et les lois spéciales.
+Dans la pratique, un contrat bien préparé doit permettre aux parties de comprendre précisément 
+leurs engagements. Il doit identifier les contractants, définir l'objet de l'accord, préciser les 
+conditions financières et les délais, et organiser les conséquences des difficultés d'exécution.
+La meilleure manière d'apprendre cette matière consiste à partir de situations concrètes. Pour 
+chaque contrat, l'étudiant doit se poser quatre questions :
+1. Comment le contrat s'est-il formé ?
+2. Quelles sont les obligations de chaque partie ?
+3. Le contrat a-t-il été correctement exécuté ?
+4. Quels recours la loi permet-elle en cas de difficulté ?
+Ces quatre questions constituent le fil conducteur de l'analyse juridique d'un contrat d'affaires.
+
+COURS DE DROIT COMMERCIAL MALGACHE
+Matière : Droit commercial
+Domaine : Droit des affaires
+Pays : Madagascar
+INTRODUCTION GÉNÉRALE
+Le commerce occupe une place importante dans la vie économique de Madagascar. Les 
+commerçants approvisionnent les marchés, les entreprises créent des emplois, les importateurs 
+et les exportateurs participent aux échanges internationaux, tandis que les petites entreprises 
+contribuent à l'activité économique locale. Mais le commerce ne peut pas fonctionner 
+uniquement sur la confiance ou les habitudes. Il a besoin de règles permettant de déterminer qui 
+peut exercer une activité commerciale, quelles obligations doivent être respectées, comment 
+protéger les clients et les partenaires commerciaux et comment régler les conflits. C'est 
+précisément le rôle du droit commercial.
+1. Définition du droit commercial
+Le droit commercial est une branche du droit privé qui regroupe les règles applicables aux actes 
+de commerce, aux commerçants et à certaines activités économiques.
+Il encadre notamment :
+• l'exercice de la profession commerciale ;
+• les actes de commerce ;
+• les entreprises commerciales ;
+• le fonds de commerce ;
+• les relations entre commerçants ;
+• la concurrence ;
+• les difficultés rencontrées par les entreprises ;
+• le règlement des différends commerciaux.
+Exemple : une commerçante de Toliara achète des vêtements à Antananarivo pour les revendre 
+dans sa boutique. Son activité soulève plusieurs questions de droit commercial : son statut, ses 
+obligations professionnelles, les contrats conclus avec ses fournisseurs et les règles relatives à 
+la concurrence.
+2. Pourquoi étudier le droit commercial malgache ?
+
+L'étude de cette matière permet de comprendre le fonctionnement juridique des activités 
+commerciales à Madagascar. Elle permet également aux futurs juristes, commerçants, 
+gestionnaires et entrepreneurs d'anticiper les difficultés et de mieux protéger leurs intérêts.
+3. Objectifs du cours
+À la fin du cours, l'étudiant doit être capable de :
+1. expliquer l'évolution historique du droit commercial malgache ;
+2. identifier les principales sources du droit commercial ;
+3. distinguer un acte de commerce d'un acte civil ;
+4. déterminer les conditions d'acquisition de la qualité de commerçant ;
+5. expliquer la notion de fonds de commerce ;
+6. distinguer la concurrence loyale des pratiques interdites ;
+7. comprendre le fonctionnement de l'arbitrage commercial ;
+8. analyser un cas pratique en utilisant les textes juridiques applicables.
+PREMIÈRE PARTIE : L'HISTOIRE ET LES SOURCES DU DROIT COMMERCIAL 
+MALGACHE
+CHAPITRE I : L'ÉVOLUTION HISTORIQUE DU DROIT COMMERCIAL À 
+MADAGASCAR
+Section 1 : Les pratiques commerciales avant la colonisation
+Avant la mise en place d'un droit commercial écrit inspiré des systèmes juridiques 
+étrangers, les échanges à Madagascar reposaient notamment sur les usages locaux, les marchés, 
+les relations entre producteurs et commerçants et les pratiques de crédit. Les échanges de 
+produits agricoles, de bétail, de produits artisanaux et de marchandises participaient déjà à 
+l'organisation de la vie économique.
+Les pratiques coutumières pouvaient jouer un rôle dans les relations économiques. Toutefois, 
+il ne faut pas considérer que toutes les régions de Madagascar connaissaient les mêmes règles 
+ou les mêmes usages. Exemple : un producteur vend sa récolte à un commerçant qui s'engage 
+à payer une partie du prix immédiatement et le solde après la vente des produits. Cette relation 
+économique peut soulever des questions de confiance, de preuve et d'exécution des 
+engagements.
+Section 2 : L'influence du droit français
+La période coloniale a profondément marqué l'organisation juridique du commerce à 
+Madagascar. Le droit commercial français a influencé les textes appliqués dans le pays, 
+notamment à travers le Code de commerce. Cet héritage explique pourquoi certaines notions 
+du droit commercial malgache ressemblent à celles du droit français. Le Code de commerce 
+utilisé à Madagascar a longtemps conservé une rédaction ancienne. L'exposé des motifs de la 
+
+Loi n° 99-018 du 2 août 1999 relative au statut du commerçant reconnaît d'ailleurs le caractère 
+ancien et insuffisamment adapté de ce code. Cette influence historique ne signifie pas que le 
+droit malgache se confond aujourd'hui avec le droit français. Les lois adoptées par Madagascar
+constituent le fondement de l'ordre juridique national.
+Section 3 : La période postérieure à l'indépendance
+Après l'indépendance, Madagascar a progressivement développé son propre cadre législatif. Le 
+droit commercial a évolué par l'adoption de textes portant sur différentes questions : le statut 
+du commerçant, les sociétés commerciales, les sûretés, le fonds de commerce, la concurrence 
+et les procédures collectives.
+Parmi les étapes importantes figurent :
+• 1999 : adoption de la Loi n° 99-018 du 2 août 1999 relative au statut du commerçant ;
+• 2003-2004 : adoption de la Loi n° 2003-036 du 30 janvier 2004 relative aux sociétés 
+commerciales et de la Loi n° 2003-038 du 3 septembre 2004 sur le fonds de commerce 
+;
+• 2004 : adoption de la Loi n° 2003-042 du 3 septembre 2004 sur les procédures 
+collectives d'apurement du passif ;
+• 2014 : adoption de la Loi n° 2014-015 modifiant et complétant certaines dispositions de 
+la loi sur le fonds de commerce ;
+• 2018 : adoption de la Loi n° 2018-020 du 23 août 2018 portant refonte de la loi sur la 
+concurrence.
+Ces textes montrent que le droit commercial malgache s'est progressivement adapté aux besoins 
+des entreprises et à l'évolution des relations économiques.
+Section 4 : Le droit commercial malgache aujourd'hui
+Aujourd'hui, le droit commercial malgache est constitué d'un ensemble de règles 
+nationales, de dispositions issues du droit civil, de textes réglementaires et de conventions 
+internationales applicables. Il doit notamment répondre à plusieurs enjeux :
+• faciliter la création et le développement des entreprises ;
+• sécuriser les transactions commerciales ;
+• améliorer la transparence des relations économiques ;
+• lutter contre les pratiques commerciales déloyales ;
+• favoriser le règlement des conflits ;
+• permettre aux entreprises malgaches de participer aux échanges internationaux.
+Schéma n° 1 : L'évolution historique du droit commercial malgache
+
+Schéma à reproduire au tableau
+PRATIQUES COMMERCIALES TRADITIONNELLES
+ |
+ v
+INFLUENCE HISTORIQUE DU DROIT FRANÇAIS
+ |
+ v
+ÉVOLUTION DU DROIT APRÈS L'INDÉPENDANCE
+ |
+ v
+LOIS MALGACHES SPÉCIFIQUES
+ |
+ v
+DROIT COMMERCIAL MALGACHE CONTEMPORAIN
+ |
+ v
+ADAPTATION AUX NOUVEAUX ÉCHANGES ÉCONOMIQUES 
+ pourquoi un pays doit-il faire évoluer son droit commercial ?
+Réponse : parce que les activités économiques changent. Les nouvelles formes d'entreprise, les 
+échanges internationaux, le commerce électronique et les pratiques de marché peuvent 
+nécessiter des règles adaptées.
+CHAPITRE II : LES SOURCES DU DROIT COMMERCIAL 
+MALGACHE
+Section 1 : Les sources écrites
+Les sources écrites sont les textes juridiques qui organisent les activités commerciales.
+1. La Constitution
+La Constitution constitue la norme fondamentale de l'ordre juridique malgache. Les lois et 
+règlements doivent respecter les exigences constitutionnelles applicables. Elle établit 
+notamment le cadre institutionnel dans lequel les pouvoirs publics exercent leurs compétences 
+législatives et réglementaires.
+2. Le Code de commerce
+Le Code de commerce constitue une référence pour les règles commerciales générales, sous 
+réserve des modifications apportées par les lois particulières. Le texte disponible sur le site du 
+ministère de la Justice présente notamment les dispositions relatives aux commerçants et aux 
+actes de commerce, modifiées par la Loi n° 99-018 du 2 août 1999. Il faut consulter le Code de 
+
+commerce en tenant compte des textes postérieurs qui ont modifié, complété ou abrogé 
+certaines dispositions.
+3. Les lois spéciales
+Plusieurs lois régissent des aspects particuliers de la vie commerciale.
+Texte juridique Domaine principal
+Loi n° 99-018 du 2 août 1999 Statut du commerçant
+Loi n° 2003-036 du 30 janvier 2004 Sociétés commerciales
+Loi n° 2003-038 du 3 septembre 2004 Fonds de commerce
+Loi n° 2003-042 du 3 septembre 2004 Procédures collectives d'apurement du passif
+Loi n° 2003-041 du 3 septembre 2004 Sûretés
+Loi n° 2018-020 du 23 août 2018 Concurrence
+Ces références doivent être rapprochées des textes modificatifs et des dispositions 
+réglementaires applicables à chaque situation.
+4. Les règlements
+Les décrets, arrêtés et autres actes réglementaires précisent les modalités d'application de 
+certaines lois. Exemple : une loi peut prévoir une obligation de déclaration ou 
+d'immatriculation, tandis que des textes réglementaires précisent les formalités à accomplir.
+Section 2 : Les sources internationales
+Le commerce ne s'arrête pas aux frontières nationales. Les entreprises malgaches peuvent 
+acheter, vendre, transporter ou financer des marchandises à l'étranger. Certaines règles 
+internationales peuvent alors s'appliquer. Il peut s'agir :
+• des traités et conventions internationales en vigueur pour Madagascar ;
+• des règles internationales de transport ;
+• des conventions relatives à l'arbitrage ;
+• des règles uniformes adoptées par des organisations professionnelles, lorsqu'elles sont 
+applicables au contrat.
+Il faut cependant vérifier, pour chaque instrument, son champ d'application et son statut 
+juridique à Madagascar.
+ Précision importante concernant l'OHADA : Madagascar n'est pas un État membre 
+de l'Organisation pour l'harmonisation en Afrique du droit des affaires. Les Actes 
+uniformes de l'OHADA ne constituent donc pas, en tant que tels, le droit commercial 
+
+général directement applicable à Madagascar. Ils peuvent néanmoins être étudiés en 
+droit comparé.
+Section 3 : Les usages commerciaux
+Les usages sont des pratiques régulièrement suivies dans un secteur professionnel. Ils peuvent 
+avoir une importance dans l'interprétation ou l'exécution des relations commerciales, dans les 
+limites prévues par le droit applicable. Exemple : des professionnels d'un secteur ont l'habitude 
+de confirmer les commandes par écrit avant la livraison. Un usage ne peut toutefois pas être 
+invoqué pour écarter automatiquement une règle légale impérative.
+Section 4 : La jurisprudence
+La jurisprudence est constituée par les décisions rendues par les juridictions. Elle contribue à 
+interpréter les textes et à préciser leur application aux situations concrètes. Exemple : une 
+décision peut permettre de comprendre les critères utilisés pour distinguer une activité 
+commerciale d'une activité civile.
+Section 5 : La doctrine
+La doctrine regroupe les analyses des universitaires, des chercheurs et des juristes. Elle aide à 
+comprendre les règles, à comparer les solutions et à discuter les évolutions du droit. Elle n'a 
+pas, en elle-même, la même force obligatoire qu'une loi.
+Schéma n° 2 : Les sources du droit commercial
+
+ DROIT COMMERCIAL MALGACHE
+ |
+ +------------+------------+
+ | | |
+ v v v
+ SOURCES SOURCES SOURCES
+ ÉCRITES INTERNATIONALES PROFESSIONNELLES
+ | | |
+ v v v
+ Lois et codes Traités et Usages
+ Règlements conventions
+ |
+ v
+ INTERPRÉTATION
+ |
+ +------------------+
+ | |
+ v v
+ JURISPRUDENCE DOCTRINE
+DEUXIÈME PARTIE : LES ACTES DE COMMERCE ET LA QUALITÉ DE 
+COMMERÇANT
+CHAPITRE I : LES ACTES DE COMMERCE
+Section 1 : Définition de l'acte de commerce
+Un acte de commerce est un acte auquel le droit reconnaît un caractère commercial. 
+Cette qualification est importante, car elle permet de déterminer les règles applicables à une 
+opération et, selon le cas, les obligations professionnelles de la personne qui l'accomplit. La Loi 
+n° 99-018 du 2 août 1999 a précisé la définition des actes de commerce dans le Code de 
+commerce malgache. Son article 1-2 énumère notamment l'achat en vue de la revente, les 
+opérations bancaires, les opérations de change, le courtage, l'assurance, le transit, certaines 
+opérations entre commerçants, les opérations de manufacture, le transport et les 
+télécommunications.
+Section 2 : Les principales catégories d'actes de commerce
+
+1. L'achat pour revendre
+Il s'agit d'une opération commerciale classique. Exemple : une commerçante achète 100 sacs 
+de riz pour les revendre sur le marché.L'intention de revendre est un élément essentiel de cette 
+qualification. En revanche, une personne qui achète du riz pour la consommation de sa famille 
+ne réalise pas, pour cette seule raison, un acte de commerce.
+2. Les opérations bancaires et financières
+Les opérations bancaires, de change et certaines opérations financières sont expressément 
+reconnues comme commerciales par les textes applicables. Exemple : une banque réalise une 
+opération de crédit dans le cadre de son activité professionnelle. Il faut cependant tenir compte 
+des réglementations particulières propres aux établissements bancaires et financiers.
+3. Les opérations de transport
+Le transport de marchandises réalisé dans le cadre d'une activité professionnelle peut constituer 
+une activité commerciale. Exemple : une entreprise transporte des marchandises entre Toliara 
+et Antananarivo contre rémunération.
+4. Les opérations de manufacture
+La transformation de matières premières ou de produits peut également présenter un caractère 
+commercial dans les conditions prévues par la loi.
+Exemple : une entreprise achète du coton, le transforme en vêtements et commercialise les 
+produits obtenus.
+5. Les opérations d'intermédiaire
+Les activités de courtage, de commission et d'agence peuvent constituer des activités 
+commerciales. Exemple : un intermédiaire met en relation un grossiste et un détaillant afin de 
+faciliter la conclusion d'une vente.
+Section 3 : Les actes civils et les actes commerciaux
+Il faut distinguer les actes commerciaux des actes civils. Un acte civil relève du droit civil 
+lorsque les règles applicables lui attribuent cette nature. Un acte commercial relève du droit 
+commercial lorsqu'il satisfait aux critères de qualification prévus par la loi. Exemple n° 1 : un 
+particulier achète un téléphone pour son usage personnel. L'achat est normalement civil.
+Exemple n° 2 : un commerçant achète cinquante téléphones pour les revendre dans son 
+magasin. L'opération présente un caractère commercial.
+
+Exemple n° 3 : une personne vend occasionnellement un meuble usagé lui appartenant. Cette 
+vente n'est pas automatiquement un acte de commerce.
+Section 4 : L'acte de commerce par nature, par la forme et par accessoire
+Cette classification doit être utilisée avec prudence : toutes les catégories ne s'appliquent pas de 
+la même manière à toutes les opérations.
+A. L'acte de commerce par nature
+Il s'agit d'un acte qui est commercial en raison de son objet ou de l'activité dans laquelle il 
+s'inscrit. Exemple : l'achat de marchandises en vue de leur revente.
+B. L'acte de commerce par la forme
+Dans certains systèmes juridiques, certains actes sont commerciaux en raison de leur forme 
+juridique. Il faut toutefois vérifier le fondement légal applicable à Madagascar avant de qualifier 
+un acte de commercial par la forme.
+C. L'acte de commerce par accessoire
+Un acte qui serait normalement civil peut, dans certaines circonstances, être rattaché à une 
+activité commerciale lorsqu'il est accompli pour les besoins de celle-ci. Exemple : un 
+commerçant achète du matériel destiné à équiper son magasin. La qualification exacte dépend 
+des règles applicables et de la situation étudiée.
+Schéma n° 3 : La qualification d'un acte
+ OPÉRATION RÉALISÉE
+ |
+ v
+ QUEL EST SON OBJET ?
+ |
+ +--------+--------+
+ | |
+ v v
+ACHAT POUR REVENTE USAGE PERSONNEL
+ | |
+ v v
+ACTE COMMERCIAL ACTE CIVIL
+SI LES CONDITIONS EN PRINCIPE
+SONT RÉUNIES
+Ce schéma est volontairement simplifié : d'autres actes peuvent être commerciaux même 
+lorsqu'il n'y a pas d'achat pour revendre.
+
+CHAPITRE II : LA QUALITÉ DE COMMERÇANT
+Section 1 : Définition du commerçant
+Selon l'article 1-1 du Code de commerce, issu de la Loi n° 99-018 du 2 août 1999, sont 
+commerçants ceux qui accomplissent des actes de commerce à titre indépendant, dans un but 
+lucratif, et en font leur profession habituelle. Cette définition permet d'identifier plusieurs 
+conditions.
+Section 2 : Les conditions d'acquisition de la qualité de commerçant
+1. Accomplir des actes de commerce
+La personne doit exercer une activité entrant dans le champ des actes de commerce. Exemple : 
+acheter régulièrement des marchandises pour les revendre.
+2. Agir à titre indépendant
+La personne doit agir pour son propre compte ou dans le cadre d'une activité indépendante. Un 
+salarié qui vend les produits de son employeur dans le cadre de son contrat de travail n'acquiert 
+pas, pour cette seule raison, la qualité de commerçant.
+3. Rechercher un but lucratif
+L'activité doit être exercée dans une logique de réalisation de bénéfices. Cela ne signifie pas 
+que le commerçant doit effectivement réaliser un bénéfice chaque mois. Une entreprise peut 
+subir des pertes tout en conservant son caractère commercial.
+4. Exercer l'activité de manière habituelle
+L'activité doit être exercée de façon habituelle et professionnelle. Une opération isolée ne suffit 
+pas nécessairement à conférer la qualité de commerçant. Exemple : une personne vend une fois 
+un ancien réfrigérateur. Elle ne devient pas commerçante pour cette seule raison. À l'inverse, 
+une personne qui achète régulièrement des appareils électroménagers pour les revendre exerce 
+une activité qui peut lui conférer cette qualité.
+Section 3 : Les obligations du commerçant
+Le commerçant doit respecter les règles applicables à son activité. Selon sa situation, il peut 
+notamment être tenu :
+• de procéder aux formalités d'immatriculation requises ;
+• de tenir une comptabilité conforme aux règles applicables ;
+• de conserver les documents professionnels nécessaires ;
+• de respecter ses obligations fiscales ;
+
+• de respecter les règles relatives à la concurrence ;
+• de respecter les réglementations propres à son secteur ;
+• de respecter les règles relatives à la protection des consommateurs.
+Ces obligations varient selon que l'activité est exercée par une personne physique ou par 
+une société, ainsi que selon la nature et la taille de l'entreprise.
+Section 4 : Les limites à la liberté d'exercer le commerce
+La liberté d'entreprendre ne signifie pas que toute personne peut exercer n'importe quelle 
+activité sans condition. Certaines activités sont soumises à des autorisations, à des qualifications 
+professionnelles ou à des règles de contrôle particulières. Il existe également des situations 
+d'incapacité, d'incompatibilité ou d'interdiction prévues par les textes applicables. Exemple :
+l'exploitation d'une activité bancaire ne peut pas être assimilée à l'ouverture d'une boutique 
+ordinaire. Elle est soumise à une réglementation spéciale.
+Section 5 : La preuve des actes de commerce
+L'article 4-1 de la Loi n° 99-018 prévoit que les actes de commerce peuvent être prouvés par 
+tous moyens à l'égard des commerçants. Cette règle facilite la preuve des opérations 
+commerciales, mais elle ne signifie pas que toute preuve est automatiquement recevable ou 
+suffisante dans toutes les situations. Il faut tenir compte des textes spéciaux et des circonstances 
+du litige.
+Tableau récapitulatif
+Critère Explication Exemple
+Acte de 
+commerce
+Activité qualifiée de commerciale par 
+la loi Achat pour revendre
+Indépendance Activité exercée à titre indépendant Exploitation d'une boutique
+But lucratif Recherche d'un gain économique Revente avec marge
+Habitude Exercice professionnel régulier Commerce quotidien de vêtements
+Formalités Obligations liées à l'activité Immatriculation lorsqu'elle est 
+requise
+TROISIÈME PARTIE : LE FONDS DE COMMERCE
+CHAPITRE I : LA NOTION ET LES ÉLÉMENTS DU FONDS DE COMMERCE
+
+Section 1 : Définition
+Le fonds de commerce est un ensemble d'éléments affectés à l'exploitation d'une activité 
+commerciale. Il permet au commerçant d'attirer et de conserver une clientèle. À Madagascar, 
+la Loi n° 2003-038 du 3 septembre 2004 sur le fonds de commerce organise notamment sa 
+composition, ses modes d'exploitation, sa cession et son nantissement. Elle a été modifiée par 
+la Loi n° 2014-015. Exemple : une boutique de vêtements possède une clientèle, un nom 
+commercial, une enseigne, du matériel et des marchandises. L'ensemble des éléments 
+juridiquement concernés peut constituer un fonds de commerce. Le fonds de commerce ne doit 
+pas être confondu avec la société elle-même, ni avec l'immeuble dans lequel l'activité est 
+exercée.
+Section 2 : Les éléments incorporels
+Les éléments incorporels n'ont pas une existence matérielle, mais ils peuvent avoir une valeur 
+économique. Ils peuvent notamment comprendre :
+• la clientèle ;
+• le nom commercial ;
+• l'enseigne ;
+• certains droits de propriété intellectuelle ;
+• le droit au bail, dans les conditions prévues par la loi.
+La clientèle occupe une place centrale dans l'identification du fonds de commerce.
+Section 3 : Les éléments corporels
+Les éléments corporels sont les biens matériels affectés à l'exploitation. Il peut s'agir notamment 
+:
+• du matériel professionnel ;
+• des équipements ;
+• de l'outillage ;
+• du mobilier ;
+• des marchandises et des stocks, selon les règles applicables et le contenu de l'opération.
+Section 4 : Les éléments qui ne se confondent pas avec le fonds
+Le fonds de commerce ne doit pas être assimilé à l'ensemble du patrimoine du 
+commerçant. Par exemple, les dettes personnelles du propriétaire et ses biens sans rapport avec 
+
+l'exploitation ne deviennent pas automatiquement des éléments du fonds. De même, les murs 
+du local commercial ne font pas partie du fonds du seul fait que l'activité y est exercée.
+Schéma n° 4 : La composition du fonds de commerce
+ FONDS DE COMMERCE
+ |
+ +----------+----------+
+ | |
+ v v
+ ÉLÉMENTS INCORPORELS ÉLÉMENTS CORPORELS
+ | |
+ v v
+ - Clientèle - Matériel
+ - Nom commercial - Mobilier
+ - Enseigne - Équipements
+ - Droit au bail - Stocks selon le cas
+ - Droits concernés
+ de propriété
+ intellectuelle
+CHAPITRE II : L'EXPLOITATION ET LA CESSION DU FONDS DE 
+COMMERCE
+Section 1 : L'exploitation directe
+Le commerçant peut exploiter lui-même son fonds de commerce. Il organise alors son activité, 
+sa clientèle, ses achats, ses ventes et la gestion de son entreprise. Exemple : une personne ouvre 
+une épicerie et en assure elle-même la gestion.
+Section 2 : La location-gérance
+La location-gérance permet au propriétaire d'un fonds de commerce d'en confier l'exploitation 
+à une autre personne, dans les conditions prévues par la loi. Le locataire-gérant exploite le 
+fonds et assume les obligations liées à son activité, sous réserve du régime légal applicable. 
+Exemple : le propriétaire d'un restaurant confie l'exploitation de son fonds à un gérant qui verse 
+une redevance. Il faut distinguer la location-gérance de la simple location d'un local 
+commercial. Dans la première, c'est le fonds de commerce qui fait l'objet de l'exploitation 
+confiée.
+Section 3 : La cession du fonds de commerce
+La cession est l'opération par laquelle le propriétaire transfère son fonds à un acquéreur. Elle 
+peut intervenir lorsque le commerçant souhaite vendre son activité ou lorsqu'un autre 
+
+entrepreneur veut reprendre un commerce existant. La Loi n° 2003-038 prévoit des règles 
+relatives à la rédaction de l'acte, à la publicité, à l'information des tiers et aux garanties 
+applicables. La Loi n° 2014-015 a notamment modifié les règles relatives au nantissement du 
+fonds de commerce.
+Section 4 : Les précautions à prendre avant une cession
+Avant d'acheter un fonds de commerce, il est prudent de vérifier :
+1. l'identité du vendeur et ses droits sur le fonds ;
+2. l'existence et la valeur de la clientèle ;
+3. la situation du bail commercial ;
+4. la composition du fonds ;
+5. les contrats nécessaires à l'exploitation ;
+6. les inscriptions et sûretés éventuelles ;
+7. les obligations légales de rédaction et de publicité ;
+8. les conséquences fiscales et financières de la cession.
+Exemple : un commerçant achète une boutique en pensant acquérir le local, le matériel et la 
+clientèle. Il découvre ensuite que le vendeur ne possède pas les murs et que le bail ne peut pas 
+être transféré dans les conditions qu'il imaginait. Cette situation montre pourquoi il faut 
+distinguer le fonds de commerce, le local et les droits qui leur sont associés.
+Section 5 : Le nantissement du fonds de commerce
+Le nantissement est une sûreté qui permet, sous les conditions prévues par la loi, 
+d'affecter certains éléments du fonds à la garantie d'une dette. Exemple : un commerçant 
+sollicite un prêt auprès d'une banque et constitue un nantissement de son fonds de commerce 
+afin de garantir le remboursement. Le nantissement ne signifie pas que la banque devient 
+immédiatement propriétaire du fonds. Il lui confère des droits de garantie dont l'exercice dépend 
+des règles applicables.
+Cas pratique : la vente d'une boutique
+Énoncé
+Mme R. exploite une boutique à Toliara depuis cinq ans. Elle souhaite vendre son fonds de 
+commerce à M. S. pour 35 000 000 ariary. Le prix comprend la clientèle, l'enseigne, le matériel 
+et certains stocks. Le local est loué. M. S. souhaite savoir s'il devient automatiquement 
+propriétaire du local et si toutes les dettes de Mme R. lui seront transférées.
+Questions
+1. Qu'est-ce qui est vendu ?
+2. Le local fait-il nécessairement partie du fonds ?
+
+3. Les dettes personnelles de Mme R. sont-elles automatiquement transférées ?
+4. Quelles vérifications faut-il effectuer ?
+Corrigé
+1. La vente porte sur les éléments du fonds définis dans l'acte et conformément à la loi.
+2. Non. Le local appartient au propriétaire immobilier ; le fonds de commerce et les murs 
+sont deux éléments distincts.
+3. Non. Les dettes ne sont pas automatiquement toutes transférées par le seul fait de la 
+vente du fonds. Il faut examiner les règles applicables et les engagements concernés.
+4. L'acquéreur doit vérifier la composition du fonds, la situation du bail, les inscriptions 
+éventuelles, les formalités de cession et les conséquences de l'opération.
+Texte de référence : Loi n° 2003-038 du 3 septembre 2004 sur le fonds de commerce, modifiée 
+notamment par la Loi n° 2014-015.
+QUATRIÈME PARTIE : LA CONCURRENCE ET LES PRATIQUES 
+COMMERCIALES DÉLOYALES
+CHAPITRE I : LA LIBERTÉ DE CONCURRENCE
+Section 1 : Définition de la concurrence
+La concurrence est la situation dans laquelle plusieurs entreprises proposent des biens 
+ou des services et cherchent à attirer les clients. Elle encourage les entreprises à améliorer la 
+qualité de leurs produits, à proposer des prix compétitifs et à innover. Exemple : plusieurs 
+boutiques de vêtements sont installées dans le même quartier de Toliara. Elles cherchent à 
+
+attirer la clientèle grâce à leurs prix, à la qualité des articles et au service offert. Cette 
+concurrence est normale tant qu'elle respecte les règles applicables.
+Section 2 : Le fondement juridique de la concurrence à Madagascar
+La référence essentielle est la Loi n° 2018-020 du 23 août 2018 portant refonte de la 
+loi sur la concurrence. Cette loi a remplacé la Loi n° 2005-020 du 17 octobre 2005 sur la 
+concurrence. Elle vise notamment à garantir la liberté et la loyauté de la concurrence, à renforcer 
+la compétitivité des entreprises et à protéger le bien-être des consommateurs. Il faut donc éviter 
+de présenter la Loi n° 2005-020 comme le texte principal actuellement applicable sans tenir 
+compte de son remplacement par la loi de 2018.
+Section 3 : La liberté des prix et ses limites
+En principe, les entreprises déterminent leurs prix dans le cadre du fonctionnement du marché 
+et sous réserve des règles applicables. Cette liberté ne permet pas de pratiquer n'importe quel 
+comportement. Des restrictions peuvent notamment résulter des règles sur les pratiques 
+anticoncurrentielles, de certaines réglementations sectorielles et des mesures prévues par les 
+textes en cas de circonstances particulières.
+Section 4 : La concurrence loyale
+La concurrence est loyale lorsque l'entreprise cherche à attirer la clientèle par des moyens 
+conformes au droit. Exemples :
+• améliorer la qualité du produit ;
+• proposer un meilleur service ;
+• respecter les prix annoncés ;
+• présenter honnêtement les caractéristiques des marchandises ;
+• investir dans la publicité sans tromper le consommateur .Le commerçant peut chercher 
+à se démarquer de ses concurrents. Il ne doit cependant pas utiliser des procédés 
+interdits.
+CHAPITRE II : LES PRATIQUES COMMERCIALES DÉLOYALES ET 
+ANTICONCURRENTIELLES
+Section 1 : La concurrence déloyale
+La concurrence déloyale désigne des comportements contraires aux règles de loyauté 
+dans la concurrence et susceptibles de porter atteinte aux intérêts d'un concurrent. Il faut 
+examiner les faits, les textes applicables et les conditions permettant d'engager la responsabilité 
+de leur auteur.
+
+Section 2 : Le dénigrement
+Le dénigrement consiste à discréditer les produits, le travail ou la personne d'un concurrent. 
+Exemple : un commerçant diffuse volontairement de fausses informations affirmant que les 
+produits de son concurrent sont dangereux, dans le but de détourner sa clientèle. Le problème 
+juridique ne réside pas dans le simple fait de comparer des produits, mais dans le caractère 
+déloyal du comportement et les conditions prévues par la loi.
+Section 3 : La publicité comparative trompeuse
+La publicité comparative peut permettre aux consommateurs de comparer plusieurs offres. Elle 
+devient problématique lorsqu'elle manque de loyauté ou induit le public en erreur. Exemple :
+une boutique affirme vendre les seuls produits authentiques du marché et accuse ses concurrents 
+de commercialiser des contrefaçons sans disposer d'éléments permettant de soutenir cette 
+affirmation. Une publicité doit respecter les règles applicables et ne pas induire le 
+consommateur en erreur.
+Section 4 : Le parasitisme
+Le parasitisme désigne un comportement par lequel une entreprise cherche à profiter de 
+la réputation, des investissements ou des efforts d'une autre entreprise sans supporter les mêmes 
+coûts, dans des circonstances susceptibles de constituer une pratique déloyale. Exemple : une 
+entreprise reprend de manière injustifiée les éléments distinctifs d'une campagne commerciale 
+coûteuse menée par un concurrent afin de profiter de sa notoriété. La qualification dépend des 
+faits et des critères juridiques applicables.
+Section 5 : Les pratiques anticoncurrentielles
+Il faut distinguer la concurrence déloyale des pratiques anticoncurrentielles. Les 
+pratiques anticoncurrentielles sont des comportements qui ont pour objet ou pour effet de 
+restreindre, de fausser ou d'empêcher la concurrence, selon les critères de la loi. Elles peuvent 
+notamment prendre la forme d'ententes entre entreprises ou d'abus de position dominante.
+A. Les ententes anticoncurrentielles
+Une entente peut exister lorsque plusieurs entreprises coordonnent leur comportement pour 
+limiter la concurrence. Exemple : plusieurs fournisseurs conviennent de maintenir 
+artificiellement leurs prix à un niveau déterminé afin d'empêcher une véritable concurrence.
+
+B. L'abus de position dominante
+Une entreprise en position dominante dispose d'une puissance économique importante sur un 
+marché. Cette situation n'est pas automatiquement illégale. Le problème apparaît lorsque 
+l'entreprise abuse de cette position dans des conditions interdites par la loi. Exemple : une 
+entreprise dominante impose à certains partenaires des conditions destinées à évincer 
+injustement leurs concurrents, si les conditions légales de l'abus sont réunies.
+Section 6 : Les conséquences juridiques
+Selon la nature des faits et les dispositions applicables, une pratique interdite peut entraîner des 
+mesures administratives, des sanctions prévues par la loi ou une responsabilité civile.
+Il faut identifier l'autorité compétente, la procédure applicable et les conditions de preuve avant 
+de déterminer les conséquences d'un comportement.
+Tableau comparatif
+Pratique Définition simple Exemple
+Concurrence loyale Chercher des clients par des 
+moyens licites
+Améliorer la qualité 
+des produits
+Dénigrement Discréditer injustement un 
+concurrent
+Diffuser de fausses 
+accusations
+Publicité trompeuse
+Présenter une offre de 
+manière susceptible 
+d'induire en erreur
+Annoncer une 
+qualité inexistante
+Parasitisme Profiter injustement des 
+efforts d'un concurrent
+Exploiter indûment 
+sa réputation
+
+Entente 
+anticoncurrentielle
+Coordonner des 
+comportements pour 
+restreindre la concurrence
+Fixer 
+collectivement les 
+prix
+Abus de position 
+dominante
+Utiliser abusivement une 
+puissance économique
+Évincer injustement 
+des concurrents
+Cas pratique : une concurrence déloyale
+Énoncé
+Deux magasins vendent des téléphones à Toliara. Le magasin A publie sur les réseaux sociaux 
+des messages affirmant que le magasin B vend uniquement des téléphones contrefaits. Le 
+magasin A ne présente aucun élément permettant de soutenir ses accusations. Plusieurs clients 
+annulent leurs commandes auprès du magasin B.
+Questions
+1. La concurrence entre les deux magasins est-elle interdite ?
+2. Quel comportement pose problème ?
+3. Quel texte doit être consulté ?
+4. Quels éléments le magasin B devrait-il conserver ?
+Corrigé
+1. Non. Le fait d'être concurrents n'est pas interdit.
+2. La diffusion d'accusations susceptibles de discréditer injustement le concurrent peut 
+constituer un comportement déloyal.
+3. Il faut examiner la Loi n° 2018-020 du 23 août 2018 portant refonte de la loi sur la 
+concurrence, ainsi que les autres règles pertinentes.
+4. Le magasin B devrait conserver les publications, les captures des messages, les échanges 
+avec les clients et les éléments permettant d'établir les conséquences du comportement.
+La qualification et les recours doivent être déterminés à partir des faits, des preuves et des 
+dispositions applicables.
+Texte de référence : Loi n° 2018-020 du 23 août 2018 portant refonte de la loi sur la 
+concurrence.
+
+CINQUIÈME PARTIE : L'ARBITRAGE COMMERCIAL
+CHAPITRE I : LA NOTION ET LES PRINCIPES DE L'ARBITRAGE
+Section 1 : Définition de l'arbitrage commercial
+L'arbitrage commercial est un mode de règlement des différends dans lequel les parties 
+confient à un ou plusieurs arbitres la mission de trancher leur litige, conformément au régime 
+juridique applicable. Contrairement à une simple négociation, l'arbitrage peut aboutir à une 
+sentence arbitrale qui tranche le différend. Exemple : une entreprise malgache vend des 
+produits à une entreprise étrangère. Un désaccord survient sur le paiement. Si leur contrat 
+contient une clause d'arbitrage valable, le litige peut être soumis à un tribunal arbitral dans les 
+conditions prévues.
+Section 2 : Les textes applicables à Madagascar
+
+Le régime de l'arbitrage doit être recherché dans les dispositions applicables du Code de 
+procédure civile et dans les textes qui les ont modifiées. La Loi n° 2001-022 du 9 avril 2003 a 
+modifié des dispositions relatives à l'arbitrage, notamment l'article 452 et les dispositions 
+suivantes concernant l'arbitrage commercial international. Le texte de référence distingue 
+l'arbitrage interne de l'arbitrage international et définit le caractère commercial de certaines 
+relations économiques. Pour une opération internationale, il faut également vérifier les 
+conventions internationales applicables à Madagascar ainsi que les règles choisies par les 
+parties.
+Section 3 : L'arbitrage interne et l'arbitrage international
+A. L'arbitrage interne
+Il concerne un différend présentant un caractère interne, selon les critères du droit applicable. 
+Exemple : deux entreprises établies à Madagascar sont en conflit à propos d'un contrat de 
+fourniture exécuté dans le pays.
+B. L'arbitrage international
+Il concerne un différend répondant aux critères de l'internationalité prévus par les textes 
+applicables. Exemple : une entreprise malgache conclut un contrat avec une société étrangère 
+pour la fourniture de machines. Un désaccord apparaît sur la livraison et le paiement. Le seul 
+fait qu'un contrat comporte un élément étranger ne dispense pas d'examiner les critères 
+juridiques applicables.
+Section 4 : La clause compromissoire
+La clause compromissoire est une disposition du contrat par laquelle les parties conviennent de 
+soumettre à l'arbitrage les différends qui pourraient naître de leur relation contractuelle. « Tout 
+différend relatif à l'interprétation ou à l'exécution du présent contrat sera soumis à l'arbitrage, 
+conformément aux règles applicables et aux modalités convenues entre les parties. » Cette 
+formulation est volontairement générale. Une clause réellement destinée à être utilisée dans un 
+contrat devrait préciser, lorsque cela est nécessaire, le règlement d'arbitrage retenu, le siège de 
+l'arbitrage, la langue, le nombre d'arbitres et les modalités de désignation. Il faut également 
+vérifier la validité et la portée de la clause au regard du droit applicable.
+Section 5 : Le compromis d'arbitrage
+Le compromis d'arbitrage est un accord conclu par les parties pour soumettre à l'arbitrage un 
+différend déjà né. Il se distingue de la clause compromissoire, qui prévoit à l'avance le recours 
+à l'arbitrage pour les différends futurs entrant dans son champ.
+
+Tableau comparatif
+Élément Clause compromissoire Compromis d'arbitrage
+Moment Avant la naissance du litige Après la naissance du litige
+Objet Prévoir le recours à 
+l'arbitrage Soumettre un différend existant à l'arbitrage
+Support 
+habituel Contrat commercial Accord distinct ou convention conclue après le litige
+CHAPITRE II : LA PROCÉDURE ARBITRALE ET LES EFFETS DE LA SENTENCE
+Section 1 : Le choix des arbitres
+Les parties peuvent choisir les arbitres dans les limites prévues par le droit applicable et la 
+convention d'arbitrage. Les arbitres doivent respecter les exigences d'indépendance et 
+d'impartialité applicables à leur mission. Leur rôle consiste à examiner le différend et à rendre 
+une décision selon les règles pertinentes.
+Section 2 : Le déroulement de l'arbitrage
+La procédure peut comporter plusieurs étapes :
+1. la saisine du tribunal arbitral ;
+2. la constitution du tribunal arbitral ;
+3. la présentation des demandes et des moyens de défense ;
+4. la communication et l'examen des preuves ;
+5. les audiences, lorsqu'elles sont prévues ou nécessaires ;
+6. la clôture des débats ;
+7. le prononcé de la sentence arbitrale.
+Les modalités précises dépendent du droit applicable, de la convention d'arbitrage et, le cas 
+échéant, du règlement institutionnel choisi.
+Section 3 : La sentence arbitrale
+La sentence arbitrale est la décision par laquelle le tribunal arbitral tranche le litige qui lui a été 
+soumis. Elle produit les effets prévus par le droit applicable, sous réserve des conditions 
+relatives à sa reconnaissance et à son exécution. Il ne faut pas confondre le prononcé de la 
+sentence avec la possibilité de la faire exécuter matériellement.
+
+Section 4 : La reconnaissance et l'exécution
+Lorsqu'une partie ne s'exécute pas spontanément, l'autre peut devoir entreprendre des 
+démarches juridiques pour obtenir l'exécution de la sentence. Les conditions dépendent 
+notamment du lieu où la sentence a été rendue, du droit applicable et des conventions 
+internationales pertinentes.
+Section 5 : Les avantages et les limites de l'arbitrage
+Les avantages
+• possibilité de choisir des arbitres compétents dans le domaine concerné ;
+• procédure pouvant être adaptée au différend ;
+• confidentialité possible selon les règles applicables ;
+• intérêt particulier dans certains contrats internationaux ;
+• possibilité de choisir un siège et une langue dans les limites autorisées.
+Les limites
+• coût parfois élevé ;
+• nécessité d'une convention d'arbitrage valable ;
+• difficultés éventuelles pour obtenir l'exécution d'une sentence à l'étranger ;
+• recours limités contre la sentence selon le régime applicable ;
+• risque de déséquilibre entre les parties lors de la négociation de la clause.
+L'arbitrage n'est donc pas systématiquement préférable à la justice étatique. Le choix dépend 
+de la valeur du contrat, de la nature du litige et des moyens des parties.
+Schéma n° 5 : Le déroulement simplifié de l'arbitrage commercial
+ DIFFÉREND COMMERCIAL
+ |
+ v
+ CONVENTION D'ARBITRAGE VALABLE
+ |
+ v
+ CONSTITUTION DU TRIBUNAL
+ ARBITRAL
+ |
+ v
+ ÉCHANGE DES ARGUMENTS
+ ET DES PREUVES
+ |
+ v
+ EXAMEN DU DIFFÉREND
+
+ |
+ v
+ SENTENCE ARBITRALE
+ |
+ v
+ EXÉCUTION VOLONTAIRE
+ |
+ SI NÉCESSAIRE
+ |
+ v
+ PROCÉDURE D'EXÉCUTION
+ SELON LE DROIT APPLICABLE
+Cas pratique : un litige commercial international
+Énoncé
+Une entreprise malgache vend des produits agricoles à une société étrangère. Le contrat prévoit 
+une clause compromissoire. Après la livraison, l'acheteur refuse de payer une partie du prix, en 
+affirmant que la marchandise n'est pas conforme. Le vendeur souhaite saisir directement un 
+tribunal étatique.
+Questions
+1. Quel mode de règlement du litige est prévu ?
+2. Que faut-il vérifier avant de saisir une juridiction ?
+3. Quelles preuves les parties doivent-elles conserver ?
+4. La sentence arbitrale est-elle nécessairement exécutée immédiatement ?
+Corrigé
+1. Le contrat prévoit un recours à l'arbitrage, sous réserve de la validité et de la portée de 
+la clause.
+2. Il faut vérifier la convention d'arbitrage, son champ d'application, les règles de 
+procédure et les éventuelles conditions préalables à la saisine.
+
+3. Les parties doivent conserver le contrat, les factures, les documents de transport, les 
+certificats de qualité, les échanges et les preuves de paiement.
+4. Non. L'exécution peut nécessiter des démarches particulières selon le droit applicable 
+et les circonstances.
+Fondement juridique : dispositions du Code de procédure civile relatives à l'arbitrage, telles 
+que modifiées notamment par la Loi n° 2001-022 du 9 avril 2003, ainsi que les conventions 
+internationales applicables le cas échéant.
+INITIATION AU DROIT DU TRAVAIL MALGACHE
+Notions fondamentales – Relations individuelles et collectives de travail
+Introduction générale
+Le droit du travail est une branche du droit privé qui régit les relations entre les 
+employeurs et les travailleurs. Il organise les conditions dans lesquelles une personne met son 
+activité professionnelle au service d'une autre personne, moyennant une rémunération et dans 
+le cadre d'un lien de subordination juridique. À Madagascar, le droit du travail poursuit deux 
+objectifs complémentaires :
+• Protéger le travailleur, considéré comme la partie généralement la plus vulnérable 
+dans la relation de travail.
+• Permettre à l'employeur de diriger son entreprise, d'organiser le travail, de contrôler 
+les activités et de sanctionner les manquements professionnels dans les limites prévues 
+par la loi.
+La difficulté fondamentale du droit du travail réside donc dans la recherche d'un équilibre entre 
+le pouvoir de direction de l'employeur et les droits fondamentaux du salarié, notamment sa 
+dignité, sa santé, sa sécurité et son droit au repos.
+
+Problématique générale : Comment le droit du travail malgache permet-il de concilier le lien 
+de subordination qui caractérise la relation salariale avec la protection des droits, de la santé et 
+de la dignité du travailleur ?
+Objectifs de l'initiation
+À la fin de cette initiation, l'apprenant doit être capable de :
+1. Identifier les sources du droit du travail malgache.
+2. Comprendre les éléments constitutifs du contrat de travail.
+3. Connaître les règles relatives au salaire, au SMIG et à la durée du travail.
+4. Distinguer le repos hebdomadaire, les jours fériés et les congés.
+5. Comprendre le pouvoir disciplinaire de l'employeur.
+6. Identifier les différents modes de rupture du contrat de travail.
+7. Comprendre le rôle des représentants du personnel.
+8. Expliquer les mécanismes de protection de la santé et de la sécurité au travail.
+PREMIÈRE PARTIE – LES FONDEMENTS DU DROIT DU TRAVAIL 
+MALGACHE
+Chapitre I – Les sources du droit du travail
+Le droit du travail malgache repose sur plusieurs catégories de sources juridiques.
+Section 1 – Les sources nationales
+1. La Constitution malgache
+La Constitution constitue le fondement supérieur de l'ordre juridique national. Elle reconnaît 
+notamment les libertés fondamentales, l'égalité devant la loi et les droits qui participent à la 
+protection de la personne humaine. Dans le domaine professionnel, ces principes doivent être 
+pris en considération dans l'organisation des relations de travail.
+2. Le Code du travail
+Le texte fondamental est la loi n° 2003-044 du 28 juillet 2004 portant Code du travail.
+Il fixe notamment les règles relatives :
+• Au recrutement et au contrat de travail ;
+
+• Aux conditions de rémunération ;
+• À la durée du travail ;
+• Aux congés et aux repos ;
+• À la discipline dans l'entreprise ;
+• À la rupture du contrat ;
+• À la représentation des travailleurs ;
+• À la santé et à la sécurité au travail.
+3. Les textes réglementaires
+Les décrets et arrêtés précisent certaines dispositions du Code du travail, notamment les 
+modalités d'application du salaire minimum, les conditions de travail et les règles de santé et de 
+sécurité.
+4. Les conventions collectives
+Une convention collective est un accord conclu entre les représentants des employeurs et ceux 
+des travailleurs afin de déterminer les conditions d'emploi et de travail applicables à une 
+profession, une branche ou une entreprise.
+5. Le contrat de travail
+Le contrat constitue également une source d'obligations pour les parties. Toutefois, ses clauses 
+doivent respecter les dispositions légales et conventionnelles applicables.
+Section 2 – Les sources internationales
+Madagascar est également lié par des instruments internationaux relatifs au travail.
+On peut notamment citer :
+• Les conventions de l'Organisation internationale du Travail (OIT).
+• Les conventions internationales relatives aux droits humains.
+• Les instruments internationaux concernant la liberté syndicale, le travail des enfants, 
+l'égalité professionnelle et la sécurité au travail.
+L'OIT joue un rôle essentiel dans l'élaboration des normes internationales du travail.
+À retenir : Le droit du travail malgache ne se limite pas au Code du travail. Il résulte de 
+l'articulation entre les normes constitutionnelles, législatives, réglementaires, conventionnelles 
+et internationales.
+DEUXIÈME PARTIE – LA RELATION INDIVIDUELLE DE TRAVAIL
+Chapitre II – Le contrat de travail
+
+Section 1 – Définition et éléments constitutifs
+Le contrat de travail est une convention par laquelle une personne, appelée salarié ou travailleur, 
+s'engage à exercer une activité professionnelle au profit d'un employeur, sous son autorité, en 
+contrepartie d'une rémunération. Trois éléments permettent généralement de caractériser le 
+contrat de travail :
+1. La prestation de travail
+Le travailleur s'engage à réaliser une activité professionnelle : enseigner, conduire, vendre, 
+produire, administrer, construire, etc.
+2. La rémunération
+L'employeur verse un salaire en contrepartie du travail accompli. Cette rémunération peut 
+comprendre un salaire de base et différents accessoires.
+3. Le lien de subordination juridique
+Le travailleur exerce son activité sous l'autorité de l'employeur. Ce dernier peut notamment :
+• Donner des instructions ;
+• Organiser le travail ;
+• Contrôler l'exécution des tâches ;
+• Prendre des mesures disciplinaires en cas de manquement.
+Le lien de subordination constitue un critère essentiel de distinction entre le salarié et le 
+travailleur indépendant. Exemple : Un enseignant recruté par une école privée, qui doit respecter 
+un emploi du temps, suivre les instructions de la direction et recevoir un salaire mensuel, peut 
+être lié à l'établissement par un contrat de travail.
+Section 2 – Les différentes catégories de contrats
+Il faut distinguer principalement :
+A. Le contrat à durée indéterminée (CDI)
+Le CDI est conclu sans fixer à l'avance une date précise de fin. Il constitue la forme 
+normale et générale de la relation de travail lorsque l'emploi est permanent.
+B. Le contrat à durée déterminée (CDD)
+Le CDD est conclu pour une durée déterminée ou pour répondre à un besoin temporaire 
+prévu par la législation. Il doit respecter les conditions légales de forme, de durée et de 
+renouvellement.
+
+C. Les autres formes de travail
+Selon les situations et les dispositions légales, il peut également exister des relations de travail 
+à temps partiel, saisonnières, temporaires ou liées à l'apprentissage.
+Section 3 – Les obligations des parties
+Obligations de l'employeur Obligations du travailleur
+Payer le salaire Exécuter le travail convenu
+Respecter les conditions légales de travail Respecter les instructions licites
+Assurer la sécurité au travail Respecter les règles de sécurité
+Respecter la dignité du salarié Faire preuve de loyauté professionnelle
+Accorder les repos et congés légaux Respecter les horaires convenus
+Point essentiel : Le contrat de travail ne signifie pas que l'employeur devient propriétaire du 
+temps, du corps ou de la personne du salarié. Son pouvoir est limité par la loi et les droits 
+fondamentaux.
+Chapitre III – Le salaire et le SMIG
+Section 1 – La notion de salaire
+Le salaire est la contrepartie financière du travail fourni.
+Il peut comprendre :
+• Le salaire de base ;
+• Les primes ;
+• Les indemnités ayant une nature salariale ;
+• Les avantages en nature ;
+• Les majorations prévues par les textes applicables.
+Il faut distinguer le salaire brut du salaire net :
+• Salaire brut : rémunération avant les retenues salariales.
+• Salaire net : somme effectivement versée au travailleur après les retenues applicables.
+Section 2 – Le salaire minimum à Madagascar
+On utilise souvent le terme SMIG (salaire minimum interprofessionnel garanti). Dans le 
+nouveau Code du travail malgache, la dénomination légale est notamment Salaire minimum 
+d'embauche (SME). Il s'agit du seuil minimum réglementaire de rémunération applicable selon 
+la catégorie professionnelle et le secteur concerné. Situation au 17 novembre 2026 .Selon 
+
+l'historique publié par la CNaPS, le SME mensuel applicable depuis le 1er octobre 2026 est le 
+suivant : Régime général – secteur non agricole 315 000 Ar
+Régime agricole À vérifier sur le barème agricole 2026
+Source : historique du SME de la CNaPS, entrée en vigueur au 1er octobre 2026. 
+Le montant doit être apprécié en tenant compte de la catégorie professionnelle et du 
+barème applicable. Il ne faut donc pas confondre le minimum de la première catégorie avec les 
+rémunérations minimales des catégories supérieures.
+Section 3 – Les principes de protection salariale
+Le droit du travail protège le salaire à travers plusieurs mécanismes :
+1. Le respect du minimum légal.
+2. L'égalité de rémunération pour un travail de valeur égale, sans discrimination.
+3. Le paiement régulier du salaire.
+4. La protection contre les retenues injustifiées.
+5. La justification des éléments de rémunération.
+Cas pratique : Un employeur recrute un salarié à temps plein et lui propose 250 000 Ar par 
+mois dans le secteur non agricole, en novembre 2026. Cette rémunération doit être confrontée 
+au minimum légal en vigueur. Elle est inférieure au SME de 315 000 Ar.
+Chapitre IV – La durée du travail, le repos et les congés
+Section 1 – La durée légale du travail
+La durée du travail correspond au temps pendant lequel le salarié est à la disposition de 
+son employeur et exécute son activité professionnelle selon les règles applicables. Il faut 
+distinguer :
+• La durée légale ;
+• La durée effective ;
+• Les heures supplémentaires ;
+• Les temps de repos.
+La durée légale constitue une référence pour encadrer l'organisation du travail et protéger le 
+salarié contre les horaires excessifs. Exemple pédagogique : Un salarié qui travaille du lundi au 
+vendredi de 8 h à 12 h, puis de 14 h à 17 h, effectue 35 heures par semaine. Les heures 
+
+supplémentaires correspondent aux heures accomplies au-delà de la durée normale applicable. 
+Elles donnent lieu aux majorations prévues par la législation.
+Section 2 – Le repos du travailleur
+Le repos est un droit essentiel qui permet au salarié de récupérer physiquement et mentalement. 
+Il faut distinguer :
+1. Le repos quotidien
+Il correspond à la période de repos entre deux journées de travail.
+2. Le repos hebdomadaire
+Il permet au travailleur de bénéficier d'une interruption régulière de son activité professionnelle.
+3. Les jours fériés
+Ce sont les journées officiellement reconnues comme jours fériés. Leur traitement dépend des 
+dispositions légales et conventionnelles applicables.
+Section 3 – Les congés
+Le congé permet au salarié de suspendre temporairement son activité professionnelle tout en 
+conservant, dans les conditions prévues par la loi, son droit à rémunération.
+On distingue notamment :
+• Le congé annuel payé ;
+• Le congé de maternité ;
+• Les congés pour événements familiaux ;
+• Les congés pour maladie, selon le régime applicable ;
+• Les congés de formation ou d'éducation prévus par les textes.
+Le congé annuel payé est particulièrement important : il permet au travailleur de préserver sa 
+santé et son équilibre personnel.
+
+TROISIÈME PARTIE – LES POUVOIRS DE L'EMPLOYEUR ET LA 
+PROTECTION DU TRAVAILLEUR
+Chapitre V – Le pouvoir disciplinaire de l'employeur
+Section 1 – La notion de pouvoir disciplinaire
+Le pouvoir disciplinaire est la faculté reconnue à l'employeur de sanctionner un travailleur qui 
+ne respecte pas ses obligations professionnelles. Il découle du lien de subordination juridique. 
+Par exemple, l'employeur peut intervenir lorsqu'un salarié :
+• Refuse sans motif légitime d'exécuter une instruction professionnelle licite ;
+• Abandonne son poste ;
+• Ne respecte pas les horaires ;
+• Viole les règles de sécurité ;
+• Commet une faute professionnelle ;
+• Ne respecte pas les obligations prévues dans le règlement intérieur.
+Toutefois, le pouvoir disciplinaire n'est pas un pouvoir absolu.
+Section 2 – Les limites du pouvoir disciplinaire
+Le pouvoir disciplinaire doit respecter plusieurs principes :
+1. Le principe de légalité
+La sanction doit être conforme aux règles applicables et au règlement intérieur.
+2. Le principe de proportionnalité
+La sanction doit être adaptée à la gravité du comportement reproché.
+3. Le respect des droits de la défense
+
+Le travailleur doit pouvoir connaître les faits qui lui sont reprochés et présenter ses explications 
+dans le cadre de la procédure applicable.
+4. L'interdiction des sanctions pécuniaires
+L'employeur ne peut pas infliger des amendes ou des sanctions financières au salarié. Le 
+nouveau Code du travail prévoit que le règlement intérieur détermine la nature et le degré des 
+sanctions susceptibles d'être prononcées ainsi que les garanties procédurales des travailleurs 
+(articles 234 à 240 de la loi n° 2024-014).
+Section 3 – Le règlement intérieur
+Le règlement intérieur est un document qui fixe les règles générales et permanentes concernant 
+:
+• L'organisation technique de l'établissement ;
+• La discipline générale ;
+• Les sanctions disciplinaires ;
+• Les procédures garantissant les droits de la défense ;
+• Les règles de sécurité et de santé.
+Il est obligatoire dans les entreprises employant habituellement plus de onze travailleurs.
+Exemple pratique :
+Un salarié arrive régulièrement en retard. L'employeur peut engager une procédure disciplinaire 
+conformément au règlement intérieur. Cependant, il ne peut pas décider arbitrairement de retirer 
+une somme de son salaire à titre d'amende.
+Chapitre VI – La rupture du contrat de travail
+Section 1 – Les différentes formes de rupture
+La rupture du contrat de travail correspond à la cessation de la relation professionnelle entre le 
+salarié et l'employeur. Elle peut intervenir de plusieurs manières.
+1. La démission
+La démission est la décision du travailleur de mettre fin à son contrat de travail à durée 
+indéterminée. Elle doit résulter d'une volonté libre et non équivoque.
+2. Le licenciement
+
+Le licenciement est la décision de l'employeur de mettre fin au contrat de travail. Il peut 
+notamment être fondé sur :
+• Un motif personnel ;
+• Une faute professionnelle ;
+• Un motif économique, dans les conditions légales.
+Le licenciement doit respecter les procédures et garanties prévues par la loi.
+3. La rupture d'un commun accord
+L'employeur et le travailleur peuvent convenir de mettre fin à leur relation contractuelle. 
+L'accord doit être libre et respecter les droits du salarié.
+4. La force majeure
+La force majeure peut également entraîner la rupture du contrat dans les conditions prévues par 
+la loi et appréciées, en cas de contestation, par la juridiction compétente.
+Section 2 – Les règles applicables à la rupture
+La rupture du contrat doit tenir compte de plusieurs éléments :
+• Le motif de la rupture ;
+• Le respect du préavis, lorsqu'il est exigé ;
+• Le respect de la procédure applicable ;
+• Le paiement des sommes restant dues ;
+• Le règlement des congés acquis non pris ;
+• Le versement des indemnités légalement prévues.
+Il faut également distinguer le licenciement pour faute lourde du licenciement pour motif 
+économique. Le licenciement économique obéit à des formalités particulières, notamment la 
+consultation des représentants du personnel et l'intervention de l'inspection du travail.
+Section 3 – Les conséquences juridiques de la rupture
+À la fin du contrat, le travailleur peut prétendre, selon sa situation, à différents droits :
+1. Le salaire restant dû.
+2. L'indemnité compensatrice de préavis, lorsqu'elle est applicable.
+3. L'indemnité compensatrice de congés payés non pris.
+4. L'indemnité de licenciement, lorsque les conditions légales sont réunies.
+
+5. Les dommages-intérêts en cas de rupture abusive, selon les circonstances et la décision 
+judiciaire.
+Exemple pratique :
+Une entreprise licencie un salarié sans motif valable et sans respecter la procédure légale. Le 
+travailleur peut contester le licenciement et demander réparation devant les instances 
+compétentes.
+Chapitre VII – La représentation du personnel et les relations collectives
+Section 1 – Les syndicats professionnels
+Un syndicat professionnel est une organisation constituée par des travailleurs ou des 
+employeurs pour défendre leurs intérêts professionnels, économiques et sociaux.
+Les syndicats peuvent notamment :
+• Défendre les droits des travailleurs ;
+• Participer aux négociations collectives ;
+• Formuler des revendications ;
+• Accompagner les travailleurs dans les conflits professionnels ;
+• Contribuer au dialogue social.
+La liberté syndicale est un principe fondamental du droit du travail.
+Section 2 – Les délégués du personnel
+Les délégués du personnel sont des représentants élus des travailleurs au sein de l'établissement. 
+Selon l'article 215 de la loi n° 2024-014, leur élection est obligatoire dans les établissements 
+employant plus de onze salariés. Leur mandat est de trois ans et ils peuvent être réélus. Leurs 
+principales missions sont :
+• Présenter les réclamations individuelles et collectives ;
+• Défendre les intérêts professionnels des salariés ;
+• Saisir l'inspection du travail ;
+• Veiller au respect des règles d'hygiène et de sécurité ;
+• Participer à l'amélioration des conditions de travail ;
+• Donner leur avis sur certaines mesures envisagées par l'employeur.
+Les délégués du personnel bénéficient d'une protection particulière contre le licenciement. 
+Celui-ci doit être soumis à la décision de l'inspecteur du travail dans les conditions de l'article 
+221.
+
+Section 3 – Le comité d'entreprise
+Le comité d'entreprise est un organe consultatif de dialogue entre les représentants des 
+travailleurs et ceux de l'employeur. Il est mis en place dans les entreprises occupant au moins 
+cinquante travailleurs permanents. Il intervient notamment sur :
+• Les conditions de travail ;
+• La santé et la sécurité ;
+• Les questions sociales et culturelles ;
+• Les difficultés économiques ;
+• Les projets de licenciement collectif ;
+• L'amélioration du fonctionnement de l'entreprise.
+Il favorise ainsi la participation des travailleurs à la vie de l'entreprise.
+
+QUATRIÈME PARTIE – L'ÉQUILIBRE ENTRE SUBORDINATION ET 
+PROTECTION DE LA SANTÉ
+Chapitre VIII – La santé et la sécurité au travail
+Section 1 – L'obligation de protection de l'employeur
+Le lien de subordination donne à l'employeur le pouvoir de diriger et de contrôler le 
+travail. Mais ce pouvoir implique également des responsabilités. L'employeur doit prendre les 
+mesures nécessaires pour protéger la santé physique et mentale de ses salariés. Cette obligation 
+comprend notamment :
+• La prévention des accidents de travail ;
+• La mise à disposition des équipements de protection ;
+• L'entretien des installations et des matériels ;
+• La formation à la sécurité ;
+• L'information sur les risques professionnels ;
+• L'organisation des premiers secours ;
+• La prévention du harcèlement et des risques psychosociaux.
+Le nouveau Code du travail malgache consacre son titre IV à la sécurité et à la santé au travail.
+Section 2 – La protection de la santé physique et mentale
+La santé au travail ne concerne pas uniquement les accidents physiques. Elle comprend 
+également la prévention des risques psychosociaux. Ces risques peuvent résulter de :
+• La surcharge de travail ;
+• La pression excessive des responsables ;
+• Les horaires déraisonnables ;
+• Le harcèlement moral ;
+• Les violences professionnelles ;
+• Le manque de repos ;
+• Les conditions de travail dégradantes.
+
+Le harcèlement moral est notamment défini à l'article 12 de la loi n° 2024-014. L'employeur 
+doit également prendre des mesures appropriées pour prévenir la violence, le harcèlement et les 
+risques psychosociaux associés.
+Section 3 – La recherche de l'équilibre entre subordination et protection
+C'est ici que se trouve l'un des principaux enjeux du droit du travail. L'employeur doit 
+pouvoir organiser efficacement son entreprise. Toutefois, cette liberté ne peut pas justifier une 
+atteinte aux droits fondamentaux des travailleurs.
+Les deux dimensions de la relation de travail
+Pouvoir de l'employeur
+• Diriger
+• Organiser
+• Contrôler
+• Sanctionner
+Droits du travailleur
+• Être rémunéré
+• Être protégé
+• Se reposer
+• Être respecté
+ÉQUILIBRE JURIDIQUE
+Performance de l'entreprise et protection de la dignité, de la santé et des droits du travailleur. 
+Exemple : Un employeur peut demander à un salarié de réaliser des heures supplémentaires 
+lorsque les conditions légales sont réunies. Il ne peut cependant pas imposer des horaires 
+excessifs qui méconnaissent les limites légales et les périodes de repos.
+Idée fondamentale : Le travailleur est subordonné dans l'exécution de son activité 
+professionnelle, mais il demeure une personne titulaire de droits fondamentaux.
+
+CINQUIÈME PARTIE – APPLICATION PRATIQUE ET SYNTHÈSE
+Chapitre IX – Les institutions chargées de l'application du droit du travail
+Il est important de connaître les institutions qui interviennent dans la protection des travailleurs.
+Institution Rôle principal
+Ministère chargé du Travail Élaboration et mise en œuvre de la politique du travail
+Inspection du travail Contrôle de l'application de la législation et règlement des 
+différends
+Tribunal du travail Règlement des litiges individuels et collectifs relevant de 
+sa compétence
+CNaPS Protection sociale, retraite, prestations familiales et 
+accidents du travail
+Organisations syndicales Défense des intérêts professionnels
+Conseil national du travail et de 
+l'emploi Dialogue social et consultation des partenaires sociaux
+En cas de conflit individuel, l'inspection du travail joue un rôle essentiel. La loi prévoit 
+notamment sa saisine obligatoire avant celle de la juridiction compétente pour certains litiges 
+opposant un travailleur encore sous contrat à son employeur (articles 262 et suivants).
+Chapitre X – Cas pratiques pour les apprenants
+Voici cinq situations permettant de vérifier la compréhension du cours.
+Cas 1 : Le contrat de travail
+Une entreprise recrute une personne pour travailler du lundi au samedi. Elle lui impose des 
+horaires, lui donne des instructions et lui verse un salaire mensuel, mais refuse de signer un 
+contrat écrit.
+Question : Peut-on considérer qu'il existe une relation de travail ?
+
+réponse : Oui. L'absence d'un écrit n'empêche pas de prouver l'existence d'une relation de 
+travail. L'article 20 du Code du travail prévoit que cette relation peut être établie par tous les 
+moyens.
+Cas 2 : Le salaire minimum
+Un employeur verse 250 000 Ar à un salarié à temps plein dans le secteur non agricole en 
+novembre 2026.
+Question : Cette rémunération respecte-t-elle le minimum légal ?
+réponse : Non. Le SME mensuel du régime général est de 315 000 Ar depuis le 1er octobre 
+2026.
+Cas 3 : Le repos
+Un salarié travaille pendant plusieurs semaines sans bénéficier de 24 heures consécutives de 
+repos hebdomadaire.
+Question : L'employeur respecte-t-il la législation ?
+réponse : En principe, non. Le repos hebdomadaire est obligatoire et doit être d'au moins 24 
+heures consécutives par semaine, sous réserve des dérogations légalement prévues.
+Cas 4 : Le pouvoir disciplinaire
+Un employeur retire 20 000 Ar du salaire d'un salarié parce que celui-ci est arrivé en retard.
+Question : Cette sanction est-elle légale ?
+réponse : L'employeur ne peut pas infliger une amende ou une sanction pécuniaire. Il doit 
+respecter les procédures disciplinaires prévues par la loi.
+Cas 5 : La santé au travail
+Une entreprise oblige ses salariés à travailler dans un environnement dangereux sans 
+équipements de protection.
+Question : Quelle est la responsabilité de l'employeur ?
+Éléments de réponse : L'employeur manque à ses obligations de prévention et de protection de 
+la santé et de la sécurité des travailleurs.
+
+Fiche de révision : les notions à retenir
+Notion Définition essentielle
+Droit du travail Règles encadrant les relations professionnelles
+Contrat de travail Convention caractérisée par une prestation, une rémunération et un lien 
+de subordination
+CDI Contrat sans terme fixé à l'avance
+CDD Contrat conclu pour une durée déterminée
+SME Salaire minimum d'embauche
+Durée légale En principe 40 heures par semaine ou 173,33 heures par mois pour le 
+régime général
+Repos quotidien Au moins 12 heures consécutives
+Repos 
+hebdomadaire Au moins 24 heures consécutives
+Congé annuel 2,5 jours calendaires par mois de service effectif
+Pouvoir 
+disciplinaire
+Pouvoir de sanctionner les manquements professionnels dans le respect 
+de la loi
+Licenciement Rupture du contrat à l'initiative de l'employeur
+Démission Rupture à l'initiative du salarié
+Délégué du 
+personnel Représentant élu des travailleurs
+Références juridiques et bibliographiques
+le texte de référence n'est plus la loi n° 2003-044 du 28 juillet 2004. Elle a été remplacée par la 
+loi n° 2024-014 du 14 août 2024 portant Code du travail malagasy, publiée au Journal
+officiel le 4 novembre 2024. C'est ce nouveau Code qui doit servir de base à votre enseignement. 
+1. République de Madagascar, Constitution du 11 décembre 2010.
+2. République de Madagascar, loi n° 2024-014 du 14 août 2024 portant Code du travail 
+malagasy.
+3. République de Madagascar, décret n° 2026-1358 du 2 juin 2026 relatif au salaire 
+minimum d'embauche applicable à compter du 1er octobre 2026.
+4. Organisation internationale du Travail, Convention n° 155 sur la sécurité et la santé des 
+travailleurs.
+5. Organisation internationale du Travail, Convention n° 187 sur le cadre promotionnel 
+pour la sécurité et la santé au travail.
+
+6. Caisse nationale de prévoyance sociale (CNaPS), Historique du Salaire minimum 
+d'embauche, 2026.
+Documents juridiques à consulter :
+• Télécharger le nouveau Code du travail malgache – loi n° 2024-014.
+• Consulter les barèmes du SME sur le site de la CNaPS.
+• Consulter le décret n° 2026-1358 sur le SME.
+
+COURS D'INITIATION AU DROIT DE LA PROPRIÉTÉ INTELLECTUELLE : LE 
+DROIT DES MARQUES
+Niveau : Initiation universitaire – Droit des affaires
+Approche : Droit malgache, droit français et droit international
+INTRODUCTION GÉNÉRALE
+La propriété intellectuelle constitue une branche importante du droit des affaires. Elle 
+permet de protéger les créations intellectuelles, les innovations et les signes distinctifs utilisés 
+dans les activités économiques. Dans un environnement commercial caractérisé par la 
+concurrence, la mondialisation des échanges et le développement du commerce électronique, 
+la marque occupe une place essentielle. Elle permet à une entreprise d'identifier ses produits ou 
+ses services, de se distinguer de ses concurrents et de construire une réputation commerciale.
+Par exemple, lorsqu'une entreprise crée un nom commercial, un logo ou un signe destiné 
+à identifier ses produits, elle cherche à construire une identité sur le marché. Cependant, cette 
+identité peut être copiée, imitée ou utilisée sans autorisation par d'autres opérateurs 
+économiques. Le droit des marques intervient précisément pour protéger les intérêts du titulaire 
+et garantir une concurrence loyale.
+L'étude de cette matière nécessite une approche comparative entre le droit malgache, le 
+droit français et le droit international. Le droit français constitue notamment un exemple 
+intéressant en raison de son organisation juridique et de son appartenance au système européen 
+de protection des marques.
+Problématique : Comment le droit malgache, le droit français et les instruments internationaux 
+organisent-ils la protection juridique des marques et leur exploitation dans les activités 
+commerciales ?
+OBJECTIFS PÉDAGOGIQUES
+À la fin de cette initiation, l'étudiant doit être capable de :
+• Définir la propriété intellectuelle et la propriété industrielle.
+• Expliquer la notion juridique de marque.
+• Identifier les différentes catégories de marques.
+• Connaître les conditions de validité d'une marque.
+• Comprendre les procédures de dépôt et d'enregistrement.
+• Distinguer les systèmes de protection malgache, français et international.
+• Identifier les droits du titulaire d'une marque.
+• Comprendre les mécanismes de lutte contre la contrefaçon.
+
+• Maîtriser les principales règles relatives à l'exploitation économique des marques.
+PREMIÈRE PARTIE – LES FONDEMENTS DU DROIT DES MARQUES
+CHAPITRE I – LA NOTION DE PROPRIÉTÉ INTELLECTUELLE
+Section 1 – Définition de la propriété intellectuelle
+La propriété intellectuelle désigne l'ensemble des droits reconnus aux personnes sur leurs 
+créations intellectuelles et certains signes distinctifs utilisés dansles activités économiques. Elle 
+permet à une personne physique ou morale de bénéficier d'une protection juridique sur une 
+création immatérielle. Contrairement au droit de propriété classique, qui porte généralement sur 
+des biens matériels, la propriété intellectuelle concerne des éléments incorporels. Exemple : une 
+entreprise peut être propriétaire de ses locaux commerciaux, mais également titulaire d'une 
+marque, d'un brevet ou des droits sur certaines créations graphiques.
+Section 2 – Les branches de la propriété intellectuelle
+La propriété intellectuelle comprend deux grandes branches.
+A. La propriété littéraire et artistique
+Elle protège les œuvres de l'esprit, notamment :
+• Les livres et publications scientifiques ;
+• Les œuvres musicales ;
+• Les photographies ;
+• Les films ;
+• Les créations artistiques ;
+• Les logiciels, dans les conditions prévues par le droit d'auteur.
+Cette branche repose principalement sur le droit d'auteur et les droits voisins.
+B. La propriété industrielle
+Elle concerne les créations et signes utilisés dans les activités économiques. Elle comprend 
+notamment :
+• Les marques ;
+• Les brevets d'invention ;
+• Les dessins et modèles industriels ;
+• Les indications géographiques ;
+• Les autres signes distinctifs protégés par la législation.
+La marque relève donc de la propriété industrielle.
+
+Section 3 – Les fonctions économiques de la propriété intellectuelle
+La propriété intellectuelle poursuit plusieurs objectifs :
+1. Encourager l'innovation et la créativité.
+2. Protéger les investissements des entreprises.
+3. Préserver l'identité commerciale.
+4. Favoriser la concurrence loyale.
+5. Développer la valeur économique des créations immatérielles.
+CHAPITRE II – LA NOTION JURIDIQUE DE MARQUE
+Section 1 – Définition de la marque
+La marque est un signe servant à distinguer les produits ou les services d'une personne 
+physique ou morale de ceux des autres opérateurs économiques. Elle constitue un signe 
+distinctif qui permet au consommateur d'identifier l'origine commerciale d'un produit ou d'un 
+service. En droit français, l'article L.711-1 du Code de la propriété intellectuelle définit les 
+signes susceptibles de constituer une marque.
+En droit international, l'article 15 de l'Accord sur les ADPIC reconnaît également la 
+possibilité de protéger les signes permettant de distinguer les produits ou services d'une 
+entreprise de ceux d'autres entreprises.
+Section 2 – Les différentes catégories de marques
+A. La marque verbale
+Elle est constituée de mots, de lettres, de chiffres ou de combinaisons de caractères. Exemple : 
+une entreprise peut déposer le nom « MADA FASHION » pour identifier ses vêtements.
+B. La marque figurative
+Elle est constituée d'un dessin, d'un symbole ou d'un élément graphique.
+C. La marque semi-figurative
+Elle associe un élément verbal et un élément graphique.
+D. La marque tridimensionnelle
+Elle peut porter sur une forme particulière de produit ou d'emballage, sous réserve des 
+conditions légales.
+E. Les autres signes
+
+Selon le droit applicable, certains signes sonores, de couleur ou multimédias peuvent également 
+être protégés.
+Section 3 – Les fonctions de la marque
+La marque remplit principalement quatre fonctions.
+• Fonction distinctive : elle différencie les produits et services.
+• Fonction d'identification : elle permet au consommateur de reconnaître leur origine 
+commerciale.
+• Fonction publicitaire : elle participe à la promotion des produits.
+• Fonction économique : elle contribue à la valeur commerciale de l'entreprise.
+
+DEUXIÈME PARTIE – LES CONDITIONS JURIDIQUES DE PROTECTION DES 
+MARQUES
+CHAPITRE III – LES CONDITIONS DE VALIDITÉ
+Section 1 – Le caractère distinctif
+Pour être protégée, une marque doit posséder un caractère distinctif. Cela signifie qu'elle 
+doit permettre au consommateur de distinguer les produits ou services concernés de ceux des 
+concurrents. Un terme générique désignant directement un produit ne peut normalement pas 
+être monopolisé comme marque pour ce produit. Exemple : le terme « chaussures » ne peut pas 
+être approprié exclusivement pour désigner des chaussures. En revanche, une dénomination 
+arbitraire ou inventée peut présenter un caractère distinctif.
+Section 2 – La disponibilité de la marque
+Une marque doit être disponible au moment de son dépôt.
+Le demandeur doit vérifier qu'il n'existe pas de droits antérieurs susceptibles de faire obstacle 
+à son enregistrement.
+La recherche d'antériorité porte notamment sur :
+• Les marques identiques ;
+• Les marques similaires ;
+• Les ressemblances phonétiques ;
+• Les ressemblances visuelles ;
+• Les ressemblances conceptuelles ;
+• Les produits et services concernés.
+En droit français, l'article L.711-3 du Code de la propriété intellectuelle encadre notamment les 
+motifs relatifs de refus liés aux droits antérieurs.
+Section 3 – La licéité de la marque
+Une marque ne doit pas être contraire aux dispositions légales.
+Elle ne doit notamment pas être trompeuse quant à la nature, à la qualité ou à la provenance des 
+produits ou services.
+Elle ne doit pas non plus porter atteinte aux signes officiels protégés ou à d'autres interdictions 
+prévues par les législations applicables.
+TROISIÈME PARTIE – LE DÉPÔT ET L'ENREGISTREMENT DES MARQUES
+
+CHAPITRE IV – LES PROCÉDURES EN DROIT MALGACHE ET EN DROIT 
+FRANÇAIS
+Section 1 – Le dépôt d'une marque à Madagascar
+À Madagascar, le régime de protection de la propriété industrielle est principalement organisé 
+par la loi n° 2017-049 du 16 février 2018.
+L'organisme compétent est l'Office malgache de la propriété industrielle (OMAPI).
+La procédure comprend généralement les étapes suivantes :
+1. Choisir le signe à protéger.
+2. Vérifier sa disponibilité.
+3. Déterminer les produits et services concernés.
+4. Identifier les classes de la classification de Nice.
+5. Déposer la demande auprès de l'OMAPI.
+6. Accomplir les formalités administratives.
+7. Obtenir l'enregistrement lorsque les conditions légales sont réunies.
+Le dépôt permet d'obtenir un droit exclusif dans les conditions prévues par la législation 
+malgache.
+Section 2 – Le dépôt d'une marque en France
+En France, le régime juridique des marques est principalement organisé par le Code de la 
+propriété intellectuelle.
+L'organisme compétent est l'Institut national de la propriété industrielle (INPI).
+La procédure comprend notamment :
+1. La recherche d'antériorité.
+2. La détermination des produits et services.
+3. Le dépôt électronique de la demande.
+4. L'examen de la demande par l'INPI.
+5. La publication au Bulletin officiel de la propriété industrielle.
+6. L'ouverture de la procédure d'opposition.
+7. L'enregistrement de la marque.
+L'enregistrement confère au titulaire un droit exclusif sur la marque pour les produits et services 
+concernés.
+Section 3 – Les différences entre les deux systèmes
+
+Éléments Madagascar France
+Texte principal Loi n° 2017-049 Code de la propriété intellectuelle
+Organisme compétent OMAPI INPI
+Dépôt Auprès de l'OMAPI Auprès de l'INPI
+Protection Territoire malgache Territoire français
+Durée initiale 10 ans 10 ans
+Renouvellement Par périodes de 10 ans Par périodes de 10 ans
+CHAPITRE V – LA CLASSIFICATION INTERNATIONALE DES PRODUITS ET 
+SERVICES
+Section 1 – La classification de Nice
+La classification de Nice permet de déterminer les catégories de produits et services pour 
+lesquelles une marque est déposée. Elle comprend 45 classes :
+• Classes 1 à 34 : produits.
+• Classes 35 à 45 : services.
+Section 2 – Quelques exemples de classes
+Classe Produits ou services
+3 Cosmétiques et produits de nettoyage
+25 Vêtements et chaussures
+29 Produits alimentaires transformés
+30 Café, thé, cacao et pâtisserie
+31 Produits agricoles bruts
+32 Boissons non alcoolisées
+35 Publicité et gestion commerciale
+41 Éducation et formation
+43 Restauration et hébergement
+Section 3 – L'intérêt juridique de la classification
+La classification permet de délimiter la protection recherchée. Une entreprise qui souhaite 
+commercialiser des vêtements et exploiter des services de vente peut notamment examiner les 
+classes 25 et 35. Toutefois, la protection dépend de la liste précise des produits et services 
+déclarés dans la demande.
+
+QUATRIÈME PARTIE – LES DROITS DU TITULAIRE DE LA MARQUE
+CHAPITRE VI – LE DROIT EXCLUSIF ET L'EXPLOITATION ÉCONOMIQUE
+Section 1 – Le droit exclusif
+L'enregistrement d'une marque confère à son titulaire un droit exclusif d'exploitation dans les 
+limites de la protection accordée. Le titulaire peut :
+• Utiliser la marque ;
+• Apposer la marque sur ses produits ;
+• L'utiliser dans ses publicités ;
+• Autoriser son utilisation par un tiers ;
+• S'opposer à certaines utilisations non autorisées ;
+• Engager une action judiciaire en cas d'atteinte à ses droits.
+En droit français, ces droits sont notamment encadrés par l'article L.713-2 du Code de la 
+propriété intellectuelle. Au niveau international, l'article 16 de l'Accord sur les ADPIC prévoit 
+également les droits conférés au titulaire.
+Section 2 – La durée de protection
+En droit malgache et en droit français, la durée de protection initiale est de dix ans à compter 
+du dépôt. Le renouvellement peut être effectué successivement pour des périodes de dix ans. 
+La marque peut ainsi bénéficier d'une protection durable, sous réserve du respect des formalités.
+Section 3 – La cession et la licence
+A. La cession de marque
+La cession consiste à transférer la propriété de la marque à une autre personne.
+B. La licence de marque
+La licence permet au titulaire d'autoriser un tiers à exploiter sa marque, sans lui transférer la 
+propriété.
+C. La franchise
+La franchise est un contrat commercial qui peut comprendre l'autorisation d'utiliser une marque, 
+la transmission d'un savoir-faire et une assistance commerciale. Il faut donc distinguer la 
+cession, qui transfère la propriété, de la licence, qui autorise simplement l'exploitation.
+
+CINQUIÈME PARTIE – LE DROIT INTERNATIONAL DES MARQUES
+CHAPITRE VII – LES PRINCIPAUX INSTRUMENTS INTERNATIONAUX
+Section 1 – La Convention de Paris de 1883
+La Convention de Paris pour la protection de la propriété industrielle du 20 mars 1883 constitue 
+un texte fondamental. Elle repose notamment sur trois principes :
+1. Le traitement national
+Chaque État membre doit accorder aux ressortissants des autres États membres une protection 
+comparable à celle accordée à ses propres ressortissants.
+2. Le droit de priorité
+L'article 4 accorde un délai de six mois pour les marques.
+3. La protection des signes officiels
+L'article 6ter organise la protection de certains emblèmes et signes officiels.
+Madagascar et la France sont parties à cette convention.
+Section 2 – L'Accord sur les ADPIC
+L'Accord sur les aspects des droits de propriété intellectuelle qui touchent au commerce a été 
+adopté dans le cadre de l'Organisation mondiale du commerce.
+Les dispositions importantes à connaître sont :
+• Article 15 : objet de la protection.
+• Article 16 : droits conférés.
+• Article 17 : exceptions.
+• Article 18 : durée de protection.
+• Article 19 : obligation d'usage.
+• Article 20 : autres exigences.
+• Article 21 : licences et cessions.
+Cet accord établit des standards minimaux de protection applicables aux membres de l'OMC.
+
+Section 3 – Le Protocole de Madrid de 1989
+Le Protocole de Madrid permet de demander une protection internationale d'une marque dans 
+plusieurs pays membres à travers une procédure centralisée administrée par l'OMPI. Il ne crée 
+pas une marque universelle. Chaque pays désigné conserve le droit d'examiner la demande selon 
+sa législation. Madagascar et la France participent à ce système.
+Section 4 – La classification de Nice
+L'Arrangement de Nice permet d'uniformiser la classification des produits et services utilisés 
+dans les demandes d'enregistrement de marques. Il facilite la compréhension des demandes 
+entre les différents offices nationaux.
+
+SIXIÈME PARTIE – LA CONTREFAÇON ET LA PROTECTION JUDICIAIRE
+CHAPITRE VIII – LES ATTEINTES AUX DROITS SUR LES MARQUES
+1 – La contrefaçon
+La contrefaçon consiste à porter atteinte aux droits reconnus au titulaire d'une marque protégée.
+Elle peut notamment prendre les formes suivantes :
+• La reproduction non autorisée d'une marque ;
+• L'imitation d'une marque dans des conditions créant un risque de confusion ;
+• L'utilisation commerciale d'un signe identique ou similaire dans les conditions prévues 
+par la loi ;
+• La commercialisation de produits portant une marque contrefaisante.
+Section 2 – La concurrence déloyale
+La concurrence déloyale correspond à un comportement fautif dans les relations entre 
+concurrents. Elle peut notamment se manifester par :
+• La confusion entre deux entreprises ;
+• Le dénigrement d'un concurrent ;
+• Le parasitisme économique ;
+• La désorganisation d'une entreprise.
+Il faut distinguer la contrefaçon, qui suppose une atteinte à un droit de propriété intellectuelle, 
+de la concurrence déloyale, qui repose sur un comportement fautif.
+Section 3 – Les sanctions et les recours
+En droit malgache, les litiges relatifs à la propriété industrielle relèvent des juridictions 
+compétentes conformément à la loi n° 2017-049.
+En droit français, les actions civiles en matière de marques relèvent notamment des tribunaux 
+judiciaires spécialement désignés.
+Le titulaire peut notamment demander :
+• La cessation de l'utilisation illicite ;
+• Des dommages-intérêts ;
+• La saisie des produits contrefaisants ;
+• Des mesures provisoires ;
+• Les sanctions pénales lorsque les conditions légales sont réunies.
+
+SEPTIÈME PARTIE – APPLICATION PRATIQUE
+CHAPITRE IX – ÉTUDES DE CAS
+Cas pratique 1 : Une entreprise malgache souhaite protéger sa marque en France
+Une entreprise installée à Antananarivo commercialise des produits cosmétiques sous la 
+dénomination « MADA BEAUTÉ ».
+Elle souhaite développer son activité en France.
+Questions :
+1. Quelle législation protège sa marque à Madagascar ?
+2. Quel organisme doit recevoir son dépôt ?
+3. Peut-elle utiliser le système de Madrid ?
+4. La protection malgache est-elle automatiquement valable en France ?
+correction :
+La marque doit être protégée conformément à la loi malgache auprès de l'OMAPI. L'entreprise 
+peut ensuite envisager une demande internationale par le système de Madrid, en désignant la 
+France. La protection française dépendra de l'examen de la demande par les autorités 
+compétentes.
+Cas pratique 2 : Une entreprise française utilise une marque déjà enregistrée à 
+Madagascar
+Une entreprise malgache possède une marque enregistrée à l'OMAPI. Une société française 
+utilise le même signe pour des produits commercialisés exclusivement en France.
+Questions :
+1. L'enregistrement malgache protège-t-il automatiquement la marque en France ?
+2. Le principe de territorialité est-il applicable ?
+3. Quelles démarches l'entreprise malgache peut-elle entreprendre ?
+correction :
+L'enregistrement malgache ne confère pas automatiquement un droit exclusif en France. Il faut 
+examiner l'existence d'une protection française ou internationale, les éventuels droits antérieurs 
+et les règles particulières applicables aux marques renommées.
+
+Cas pratique 3 : Une entreprise copie le logo d'un concurrent
+Une entreprise reprend le logo et le nom d'une autre société afin de commercialiser des produits 
+similaires.
+Questions :
+1. Peut-on caractériser une contrefaçon ?
+2. Quels droits sont susceptibles d'être violés ?
+3. Quelles actions judiciaires peuvent être engagées ?
+correction :
+Il faut examiner l'existence d'un droit antérieur, la similitude des signes, les produits concernés 
+et le risque de confusion. Si les conditions légales sont réunies, une action en contrefaçon peut 
+être engagée.
+FICHE DE SYNTHÈSE : LES TEXTES À CONNAÎTRE
+Domaine Texte juridique
+Madagascar Loi n° 2017-049 du 16 février 2018
+France Code de la propriété intellectuelle
+International Convention de Paris de 1883
+Commerce international Accord sur les ADPIC de 1994
+Dépôt international Protocole de Madrid de 1989
+Classification Arrangement de Nice de 1957
+Les organismes à connaître :
+• OMAPI : Office malgache de la propriété industrielle.
+• INPI : Institut national de la propriété industrielle en France.
+• OMPI : Organisation mondiale de la propriété intellectuelle.
+• OMC : Organisation mondiale du commerce.
+Le droit des marques constitue un instrument fondamental de protection des intérêts 
+économiques des entreprises. Il permet de préserver leur identité commerciale, de sécuriser 
+leurs investissements et de lutter contre les pratiques frauduleuses. L'étude comparative du droit 
+malgache, du droit français et du droit international montre que la protection des marques 
+repose sur des principes communs, notamment la distinctivité, l'enregistrement, le droit exclusif 
+et la territorialité. Toutefois, les modalités d'acquisition et d'exercice des droits varient selon les 
+systèmes juridiques.
+
+Pour un Etudiant en management , data sciences , robotique la maîtrise du droit des marques 
+est indispensable dans les opérations de création d'entreprise, de commercialisation, de 
+distribution, d'import-export, de franchise et de développement international.
+Références juridiques pour approfondissement
+Droit malgache
+- Loi n° 2017-049 du 16 février 2018 portant régime de protection de la propriété industrielle.
+Droit français
+• Code de la propriété intellectuelle, articles L.711-1 et suivants.
+• Articles L.712-1 et suivants relatifs au dépôt et à l'enregistrement.
+• Articles L.713-1 et suivants relatifs aux droits conférés par la marque.
+• Articles L.716-1 et suivants relatifs à la défense des droits.
+Droit international
+• Convention de Paris du 20 mars 1883.
+• Accord sur les ADPIC du 15 avril 1994.
+• Protocole de Madrid du 27 juin 1989.
+• Arrangement de Nice du 15 juin 1957.
+Sources institutionnelles
+• INPI : https://www.inpi.fr/
+• OMAPI : https://www.omapi.mg/
+• OMPI : https://www.wipo.int/
+• WIPO Lex : https://www.wipo.int/wipolex/fr/
+• OMC : https://www.wto.org/
+
+COURS D’INITIATION À LA PROTECTION DES DONNÉES À CARACTÈRE 
+PERSONNEL
+Droit malagasy, droit international et principes du RGPD européen à titre comparatif
+Introduction générale
+La protection des données à caractère personnel constitue aujourd’hui une composante 
+essentielle des droits fondamentaux et du droit du numérique. Le développement de 
+l’informatique, des réseaux sociaux, du commerce électronique, des services bancaires en ligne 
+et de l’administration numérique entraîne la collecte et le traitement d’un volume considérable 
+d’informations concernant les personnes physiques. Ces informations peuvent être utilisées 
+pour identifier une personne, connaître ses habitudes, suivre ses déplacements, apprécier sa 
+situation financière ou encore établir son profil de consommation. Leur utilisation présente des 
+avantages économiques et administratifs, mais elle comporte également des risques : 
+divulgation non autorisée, usurpation d’identité, surveillance abusive, discrimination et atteinte 
+à la vie privée. La protection des données personnelles cherche donc à établir un équilibre entre 
+deux exigences : permettre l’utilisation légitime des informations nécessaires aux activités 
+économiques et sociales, tout en protégeant les droits et libertés des personnes concernées.
+Ce cours étudie principalement le cadre juridique malagasy, les références 
+internationales et les principes du Règlement général sur la protection des données (RGPD) de 
+l’Union européenne, utilisé comme modèle comparatif. Il ne faut pas confondre le RGPD, qui 
+est un règlement européen, avec une loi directement applicable à Madagascar.
+PREMIÈRE PARTIE : LES FONDEMENTS DE LA PROTECTION DES DONNÉES 
+PERSONNELLES
+Chapitre I : La notion de données à caractère personnel
+Section 1 : Définition et identification des données personnelles
+1. Définition
+Une donnée à caractère personnel est toute information se rapportant à une personne physique 
+identifiée ou identifiable, directement ou indirectement. Une personne est directement 
+identifiable lorsque l'information permet de la reconnaître immédiatement. Elle est 
+indirectement identifiable lorsque son identification nécessite le rapprochement de plusieurs 
+informations.
+Exemples :
+• Nom et prénom ;
+• Date et lieu de naissance ;
+• Numéro de téléphone ;
+
+• Adresse électronique ;
+• Adresse physique ;
+• Numéro de carte nationale d'identité ;
+• Photographie ;
+• Empreinte digitale ;
+• Données bancaires ;
+• Adresse IP, lorsqu'elle permet d'identifier une personne ;
+• Informations relatives à la situation professionnelle.
+2. Les catégories de données personnelles
+On peut distinguer plusieurs catégories :
+• Les données d'identification : nom, prénom, numéro d'identité ;
+• Les données de contact : adresse, téléphone, courriel ;
+• Les données économiques et financières : revenus, compte bancaire, historique de 
+paiement ;
+• Les données professionnelles : emploi, rémunération, parcours professionnel ;
+• Les données relatives à la santé : diagnostic, dossier médical, résultats d'examens ;
+• Les données biométriques : empreintes digitales, reconnaissance faciale, lorsque leur 
+traitement vise à identifier une personne de manière unique.
+Certaines données sont particulièrement sensibles parce que leur utilisation peut entraîner des 
+discriminations ou porter gravement atteinte à la dignité humaine.
+Section 2 : Les notions fondamentales du traitement
+Il est important de distinguer quatre notions :
+1. La personne concernée
+Il s'agit de la personne physique à laquelle les données se rapportent.
+Exemple : un client qui communique ses informations personnelles à une banque.
+2. Le responsable du traitement
+C'est la personne physique ou morale, publique ou privée, qui détermine les finalités et les 
+moyens du traitement. Exemple : une banque qui décide de collecter les informations de ses 
+clients pour ouvrir des comptes.
+
+3. Le sous-traitant
+C'est une personne ou une entreprise qui traite les données pour le compte du responsable du 
+traitement et selon ses instructions. Exemple : une société informatique chargée d'héberger la 
+base de données d'une banque.
+4. Le traitement des données
+Le traitement désigne toute opération effectuée sur des données personnelles : collecte, 
+enregistrement, conservation, consultation, modification, communication, transmission, 
+suppression ou destruction.
+Ainsi, le simple fait d'enregistrer les noms et numéros de téléphone des étudiants dans un fichier 
+informatique constitue déjà un traitement de données personnelles.
+Chapitre II : Les enjeux de la protection des données personnelles
+Section 1 : La protection de la vie privée
+La protection des données personnelles est étroitement liée au respect de la vie privée. Elle 
+permet à chaque individu de conserver une certaine maîtrise sur les informations le concernant. 
+Une personne doit pouvoir comprendre pourquoi ses informations sont collectées, qui les 
+utilise, pendant combien de temps elles sont conservées et à qui elles sont communiquées.
+Section 2 : Les enjeux économiques et sociaux
+La protection des données concerne notamment :
+• Les établissements bancaires et financiers ;
+• Les entreprises commerciales ;
+• Les établissements d'enseignement ;
+• Les hôpitaux et centres de santé ;
+• Les administrations publiques ;
+• Les opérateurs de télécommunication ;
+• Les plateformes numériques ;
+• Les associations et organisations non gouvernementales.
+Dans le secteur bancaire, par exemple, les données personnelles sont nécessaires à 
+l'identification du client, à l'ouverture d'un compte, à l'exécution des paiements et à la 
+prévention de la fraude. Toutefois, leur collecte ne doit pas être illimitée ni détournée de sa 
+finalité.
+
+DEUXIÈME PARTIE : LE CADRE JURIDIQUE MALAGASY DE LA PROTECTION 
+DES DONNÉES PERSONNELLES
+Chapitre I : La loi malagasy n° 2014-038
+Section 1 : Le fondement légal de la protection
+À Madagascar, le texte central est la loi n° 2014-038 du 9 janvier 2015 sur la 
+protection des données à caractère personnel. Elle a pour objet de protéger les droits des 
+personnes dans le cadre des traitements de données personnelles. Son article 2 pose un principe 
+essentiel : l'informatique doit être au service de chaque personne et respecter l'identité humaine, 
+les droits humains, la vie privée ainsi que les libertés individuelles et publiques. Il reconnaît à 
+toute personne le droit à la protection des données la concernant. 
+La loi s'applique aux traitements automatisés ou non automatisés de données 
+personnelles contenues ou appelées à figurer dans des fichiers, lorsque le traitement est effectué 
+en tout ou partie sur le territoire malagasy, sous réserve des exceptions prévues par son article 
+5. Exemple : une entreprise établie à Toliara qui constitue un fichier informatique de ses 
+clients, avec leurs noms, adresses et numéros de téléphone, réalise un traitement soumis au 
+cadre légal malagasy.
+Section 2 : Les principes fondamentaux prévus par la loi malagasy
+L'article 14 de la loi n° 2014-038 prévoit plusieurs exigences qui encadrent la collecte et 
+l'utilisation des données.
+1. Le principe de loyauté et de licéité
+Les données doivent être collectées et traitées de manière loyale, licite et non frauduleuse. Cela 
+signifie qu'une entreprise ne doit pas obtenir les informations personnelles d'une personne par 
+la tromperie ou les utiliser dans un but contraire à la loi.
+2. Le principe de finalité
+Les données doivent être collectées pour des finalités déterminées, explicites et légitimes. 
+Exemple : une université collecte les coordonnées des étudiants pour assurer leur inscription et 
+leur suivi pédagogique. Elle ne doit pas automatiquement réutiliser ces informations pour des 
+opérations commerciales étrangères à cette finalité.
+3. Le principe de proportionnalité
+Les données collectées doivent être adéquates, pertinentes et non excessives par rapport à 
+l'objectif poursuivi. Exemple : pour inscrire un étudiant à un cours, il peut être nécessaire de 
+demander son nom et son numéro d'inscription. Il serait en principe disproportionné de 
+demander des informations médicales sans justification liée à l'activité.
+
+4. Le principe d'exactitude
+Les informations doivent être exactes, complètes et, si nécessaire, mises à jour. Les données 
+inexactes ou incomplètes doivent être rectifiées ou effacées lorsque cela est nécessaire.
+5. Le principe de limitation de la conservation
+Les données ne doivent pas être conservées sous une forme permettant d'identifier les personnes 
+au-delà de la durée nécessaire aux finalités pour lesquelles elles ont été collectées, sous réserve 
+des exceptions prévues par la loi.
+6. L'obligation de sécurité
+L'article 15 impose au responsable du traitement de prendre les précautions utiles pour protéger 
+les données contre la destruction accidentelle ou illicite, la perte, l'altération, la diffusion et 
+l'accès non autorisé. 
+Unité de Gouvernance Digitale
+Section 3 : Les droits des personnes concernées
+La personne concernée n'est pas un simple objet de collecte. Elle dispose de droits lui permettant 
+de contrôler l'utilisation des informations la concernant.
+Les principaux droits prévus par la loi malagasy comprennent :
+• Le droit d'opposition : l'article 22 permet, sous les conditions qu'il prévoit, de 
+s'opposer à un traitement pour un motif légitime. L'opposition à l'utilisation des données 
+à des fins de prospection est également prévue sans obligation de justifier d'un motif 
+légitime.
+• Le droit d'accès : l'article 23 permet de savoir si des données sont traitées et d'obtenir 
+des informations sur les finalités, les catégories de données, les destinataires et leur 
+origine.
+• Le droit de rectification : il permet de demander la correction des données inexactes 
+ou incomplètes, selon les dispositions de la loi.
+• Le droit à la protection contre certaines décisions automatisées : l'article 3 encadre 
+les décisions fondées sur le profilage ou l'évaluation automatisée du comportement 
+d'une personne. 
+Unité de Gouvernance Digitale+1
+Exemple pratique : un client constate que sa banque a enregistré une mauvaise adresse ou un 
+numéro de téléphone erroné. Il peut demander l'accès aux informations le concernant et leur 
+rectification.
+
+Chapitre II : Les obligations des responsables de traitement
+Section 1 : Les obligations de déclaration et d'autorisation
+La loi malagasy prévoit des formalités préalables auprès de la Commission Malagasy de 
+l'Informatique et des Libertés (CMIL). En principe, les traitements concernés doivent faire 
+l'objet d'une déclaration préalable. Certains traitements présentant des risques particuliers pour 
+les droits et libertés nécessitent une autorisation préalable, conformément notamment aux 
+articles 43 à 47.
+Il faut donc distinguer :
+• La déclaration préalable ;
+• L'autorisation préalable pour les traitements soumis à ce régime ;
+• Les éventuelles déclarations simplifiées ou dispenses prévues par la loi et les règles 
+applicables. 
+Section 2 : La sécurité et la sous-traitance
+Le responsable du traitement doit prendre des mesures techniques et organisationnelles 
+adaptées pour assurer la sécurité des données. Par exemple, une entreprise doit limiter l'accès 
+aux fichiers de ses clients aux salariés qui en ont réellement besoin. Elle doit également éviter 
+les mots de passe partagés, les supports non sécurisés et les communications de fichiers à des 
+personnes non autorisées. L'article 16 encadre la sous-traitance : le sous-traitant ne peut traiter 
+les données que sur instruction du responsable du traitement.
+Section 3 : Les transferts de données vers l'étranger
+L'article 20 est particulièrement important dans un contexte économique international.
+Il encadre le transfert de données personnelles vers un État étranger en exigeant, en principe, 
+que l'État destinataire assure un niveau de protection similaire à celui garanti par la loi 
+malagasy. Des garanties appropriées ou certaines dérogations prévues par le texte peuvent 
+permettre le transfert dans les conditions légales. Exemple : une entreprise malagasy qui utilise 
+un prestataire informatique situé à l'étranger doit examiner les conditions juridiques du transfert, 
+la protection offerte dans le pays destinataire et les garanties applicables. 
+
+Chapitre III : L'autorité de contrôle et les sanctions
+Section 1 : La Commission Malagasy de l'Informatique et des Libertés
+La loi institue, à son article 28, une autorité indépendante dénommée Commission Malagasy 
+de l'Informatique et des Libertés (CMIL). Elle est chargée de veiller au respect de la loi. Ses 
+attributions comprennent notamment l'information du public, le contrôle des traitements, la 
+réception des déclarations, la délivrance d'avis ou d'autorisations dans les cas prévus, ainsi que 
+l'exercice de pouvoirs de contrôle et de sanction. Il faut signaler une évolution institutionnelle 
+importante : le dispositif réglementaire de la CMIL a été précisé par le décret n° 2023-1541 du 
+6 décembre 2023. Une fiche juridique mise à jour en novembre 2026 signale également des 
+textes modificatifs de 2025, notamment le décret n° 2025-814 du 30 juillet 2025 relatif à la 
+désignation des membres de la Commission. 
+Section 2 : Le délégué à la protection des données
+L'article 51 prévoit la désignation d'un délégué à la protection des données à caractère personnel 
+par le responsable du traitement.
+Ses missions comprennent notamment :
+• La tenue à jour du registre des traitements ;
+• Le suivi des nouveaux traitements ;
+• La réception des demandes et réclamations des personnes ;
+• L'information du responsable du traitement sur les manquements constatés ;
+• La saisine de la CMIL dans les conditions prévues par la loi.
+Le délégué joue donc un rôle de surveillance et de conseil au sein de l'organisme.
+Section 3 : La responsabilité et les sanctions
+La violation des règles relatives aux données personnelles peut engager différentes formes de 
+responsabilité, notamment selon la nature du manquement :
+• Responsabilité civile en cas de dommage causé à une personne ;
+• Responsabilité pénale lorsque les faits constituent une infraction prévue par la 
+législation ;
+• Mesures ou sanctions administratives relevant de l'autorité compétente.
+La protection des données ne constitue donc pas seulement une obligation morale ou une bonne 
+pratique informatique : elle relève d'un véritable cadre juridique contraignant.
+
+TROISIÈME PARTIE : LES RÉFÉRENCES INTERNATIONALES ET LE 
+RGPD EUROPÉEN
+Chapitre I : Les fondements internationaux de la protection des données personnelles
+Section 1 : La protection de la vie privée dans les instruments internationaux
+La protection des données personnelles s'inscrit dans un mouvement international de 
+reconnaissance du droit au respect de la vie privée. Plusieurs instruments internationaux 
+constituent des références importantes.
+1. La Déclaration universelle des droits de l'homme de 1948
+Son article 12 interdit les immixtions arbitraires dans la vie privée, la famille, le domicile ou la 
+correspondance d'une personne. Il protège également contre les atteintes à l'honneur et à la 
+réputation. Même si ce texte n'est pas un traité international, il constitue une référence 
+fondamentale en matière de droits humains.
+2. Le Pacte international relatif aux droits civils et politiques de 1966
+Son article 17 protège toute personne contre les immixtions arbitraires ou illégales dans sa vie 
+privée, sa famille, son domicile ou sa correspondance. Il impose aux États parties de garantir 
+une protection juridique contre de telles atteintes.
+3. La Convention africaine sur la cybersécurité et la protection des données à caractère 
+personnel de 2014
+Cette convention, également appelée Convention de Malabo, constitue une référence régionale 
+africaine. Elle vise notamment à renforcer les cadres juridiques relatifs à la cybersécurité, aux 
+transactions électroniques et à la protection des données personnelles. Elle traduit la volonté 
+des États africains de développer une gouvernance numérique qui tienne compte des droits 
+fondamentaux. Il convient cependant de distinguer l'existence d'un instrument régional de son 
+applicabilité à un État donné : il faut vérifier le statut de signature, de ratification et d'entrée en 
+vigueur à l'égard de Madagascar avant de lui attribuer une force obligatoire dans l'ordre 
+juridique malagasy.
+
+Section 2 : La Convention 108 du Conseil de l'Europe
+La Convention 108 du 28 janvier 1981, intitulée Convention pour la protection des personnes 
+à l'égard du traitement automatisé des données à caractère personnel, constitue l'un des 
+premiers instruments internationaux juridiquement contraignants consacrés à cette matière. Elle 
+établit des garanties destinées à protéger les personnes contre les abus liés aux traitements 
+automatisés et favorise la circulation des données entre les États qui y sont parties.
+Elle a été modernisée par le protocole d'amendement dit Convention 108+, ouvert à la signature 
+en 2018. La Convention 108 peut être ouverte à l'adhésion d'États non membres du Conseil de 
+l'Europe. Il ne faut toutefois pas en déduire que Madagascar y est automatiquement partie. 
+Chapitre II : Le RGPD européen comme modèle de référence comparative
+Section 1 : Présentation générale du RGPD
+Le Règlement général sur la protection des données (RGPD) est le Règlement (UE) 2016/679 
+du Parlement européen et du Conseil du 27 avril 2016. Il est applicable depuis le 25 mai 2018. 
+Il encadre le traitement des données personnelles et organise leur libre circulation dans l'Union 
+européenne, tout en assurant la protection des personnes physiques. Le RGPD présente un 
+intérêt comparatif pour Madagascar parce qu'il développe des mécanismes détaillés de 
+responsabilité, de transparence, de sécurité et de contrôle des traitements.
+NB : le RGPD n'est pas une loi malagasy. Il peut néanmoins concerner une entreprise malagasy 
+dans certaines situations, notamment lorsqu'elle propose des biens ou des services à des 
+personnes se trouvant dans l'Union européenne ou suit leur comportement dans l'Union, 
+conformément à son article 3.
+Section 2 : Les sept grands principes du RGPD
+L'article 5 du RGPD énonce les principes fondamentaux du traitement des données 
+personnelles.
+1. Le principe de licéité, de loyauté et de transparence
+Les données doivent être traitées conformément à la loi, loyalement et de manière 
+compréhensible pour la personne concernée. Le responsable doit expliquer clairement quelles 
+informations il collecte, dans quel but et selon quelles modalités.
+2. Le principe de limitation des finalités
+Les données doivent être collectées pour des objectifs déterminés, explicites et légitimes. Une 
+entreprise ne peut pas collecter les coordonnées de ses clients pour une opération commerciale 
+précise, puis les utiliser librement pour d'autres objectifs incompatibles.
+
+3. Le principe de minimisation des données
+Seules les données nécessaires à l'objectif poursuivi doivent être collectées.
+Exemple : une boutique en ligne qui doit livrer un produit peut demander le nom et l'adresse de 
+livraison du client. Elle ne doit pas collecter des informations personnelles sans rapport avec la 
+livraison ou la gestion de la commande.
+4. Le principe d'exactitude
+Les informations doivent être exactes et, si nécessaire, actualisées. Les données erronées 
+doivent être rectifiées ou supprimées dans les conditions prévues par le règlement.
+5. Le principe de limitation de la conservation
+Les données doivent être conservées pendant une durée proportionnée aux finalités du 
+traitement. Une entreprise ne doit pas conserver indéfiniment toutes les informations de ses 
+anciens clients sans justification juridique.
+6. Le principe d'intégrité et de confidentialité
+Les données doivent être protégées contre les accès non autorisés, la perte, la destruction ou la 
+divulgation. Les entreprises doivent mettre en place des mesures adaptées, telles que le 
+chiffrement, les contrôles d'accès, les sauvegardes et la sécurisation des systèmes 
+informatiques.
+7. Le principe de responsabilité ou d'accountability
+Le responsable du traitement ne doit pas seulement respecter les règles : il doit également être 
+en mesure de démontrer qu'il les respecte. Il doit donc organiser ses procédures internes, 
+documenter ses traitements et conserver les éléments permettant de justifier sa conformité. Ces 
+sept principes sont principalement consacrés par l'article 5 du RGPD. 
+Section 3 : Les bases juridiques du traitement selon le RGPD
+Une idée importante doit être retenue : le consentement n'est pas l'unique fondement 
+juridique permettant de traiter des données personnelles.
+L'article 6 du RGPD prévoit six bases juridiques principales :
+1. Le consentement de la personne concernée ;
+2. L'exécution d'un contrat auquel la personne est partie ;
+3. Le respect d'une obligation légale ;
+4. La sauvegarde des intérêts vitaux d'une personne ;
+5. L'exécution d'une mission d'intérêt public ou relevant de l'autorité publique ;
+
+6. Les intérêts légitimes poursuivis par le responsable du traitement ou par un tiers, sous 
+réserve des droits et libertés de la personne concernée.
+Exemple bancaire : une banque peut traiter les données nécessaires à l'exécution du contrat 
+bancaire sans devoir demander un consentement distinct pour chaque opération indispensable. 
+Elle peut également traiter certaines données pour respecter ses obligations légales, notamment 
+en matière de lutte contre le blanchiment de capitaux.
+Le consentement, lorsqu'il constitue le fondement du traitement, doit être libre, spécifique, 
+éclairé et univoque. Il doit pouvoir être retiré.
+Chapitre III : Les droits reconnus aux personnes par le RGPD
+Section 1 : Les droits d'information et d'accès
+La personne concernée doit être informée de l'utilisation de ses données. L'article 15 du RGPD 
+lui reconnaît le droit d'obtenir la confirmation que des données la concernant sont ou ne sont 
+pas traitées, ainsi que l'accès à ces données et à différentes informations sur leur traitement.
+Elle peut notamment connaître :
+• Les finalités du traitement ;
+• Les catégories de données utilisées ;
+• Les destinataires des données ;
+• La durée de conservation envisagée ;
+• L'existence de ses droits.
+Section 2 : Les droits de rectification, d'effacement et de limitation
+Le RGPD reconnaît plusieurs moyens d'intervention à la personne concernée :
+• Article 16 : droit de rectification, pour corriger les données inexactes ou compléter les 
+données incomplètes ;
+• Article 17 : droit à l'effacement, également appelé droit à l'oubli, dans les situations 
+prévues par le règlement ;
+• Article 18 : droit à la limitation du traitement, qui permet, dans certaines 
+circonstances, de limiter temporairement l'utilisation des données.
+Ces droits ne sont pas absolus. Le droit à l'effacement, par exemple, connaît des exceptions, 
+notamment lorsque la conservation est nécessaire au respect d'une obligation légale ou à la 
+constatation, à l'exercice ou à la défense de droits en justice. 
+
+Section 3 : Le droit à la portabilité et le droit d'opposition
+1. Le droit à la portabilité
+L'article 20 permet, sous certaines conditions, à la personne de recevoir les données qu'elle a 
+fournies à un responsable du traitement dans un format structuré, couramment utilisé et lisible 
+par machine, et de les transmettre à un autre responsable. Exemple : un utilisateur peut récupérer 
+certaines données fournies à une plateforme numérique afin de les transférer vers un autre 
+service.
+2. Le droit d'opposition
+L'article 21 permet à la personne de s'opposer à certains traitements, notamment ceux fondés 
+sur l'intérêt légitime ou réalisés à des fins de prospection, dans les conditions prévues par le 
+règlement.
+3. Les décisions individuelles automatisées
+L'article 22 encadre le droit de ne pas faire l'objet d'une décision fondée exclusivement sur un 
+traitement automatisé, y compris le profilage, lorsqu'elle produit des effets juridiques ou affecte 
+la personne de manière significative, sous réserve des exceptions prévues. Ces dispositions sont 
+particulièrement importantes à l'heure du développement de l'intelligence artificielle, des 
+algorithmes de notation et des systèmes automatisés d'évaluation du risque. 
+
+QUATRIÈME PARTIE : ÉTUDE COMPARATIVE ENTRE LE DROIT MALAGASY 
+ET LE RGPD
+Chapitre I : Les convergences et les différences
+Section 1 : Les principes communs
+La loi malagasy n° 2014-038 et le RGPD poursuivent une finalité commune : protéger les 
+personnes physiques contre les risques liés à l'utilisation de leurs données personnelles. Les 
+deux textes consacrent notamment :
+• La licéité et la loyauté du traitement ;
+• La détermination des finalités ;
+• La proportionnalité des données collectées ;
+• L'exactitude des informations ;
+• La limitation de la conservation ;
+• La sécurité des données ;
+• Les droits des personnes concernées ;
+• L'encadrement des transferts internationaux.
+La loi malagasy contient donc déjà plusieurs principes qui se retrouvent dans le RGPD. Il serait 
+inexact de présenter la protection des données comme une matière totalement nouvelle dans le 
+droit malagasy.
+
+Section 2 : Les principales différences
+Éléments de 
+comparaison Droit malagasy RGPD européen
+Texte principal Loi n° 2014-038 Règlement UE 2016/679
+Autorité de contrôle CMIL Autorités nationales de contrôle 
+indépendantes
+Principes 
+fondamentaux Article 14 notamment Article 5
+Licéité du traitement Principes et conditions 
+prévus par la loi
+Six bases juridiques détaillées à l'article 
+6
+Droits des personnes
+Accès, opposition, 
+rectification et autres 
+garanties légales
+Accès, rectification, effacement, 
+limitation, portabilité et opposition, 
+entre autres
+Sécurité Article 15 Article 32
+Sous-traitance Article 16 Articles 28 et suivants
+Transfert international Article 20 Articles 44 à 49
+Responsabilité Régime prévu par la loi 
+malagasy
+Principe d'accountability à l'article 5, 
+paragraphe 2
+Délégué à la 
+protection des données Article 51 Articles 37 à 39
+Cette comparaison met en évidence une différence de niveau de détail et d'organisation 
+juridique. Le RGPD développe davantage certains mécanismes, notamment la portabilité, la 
+responsabilité démontrable, la notification des violations et l'analyse d'impact. Il ne faut 
+cependant pas en conclure que tous les mécanismes européens sont absents du droit malagasy 
+: chaque disposition doit être comparée avec l'ensemble de la loi nationale et de ses textes 
+d'application.
+Section 3 : Les transferts internationaux de données
+Les transferts internationaux constituent un enjeu majeur pour les entreprises malagasy qui 
+travaillent avec des partenaires étrangers. Exemple : une entreprise de Madagascar utilise un 
+hébergeur informatique établi en Europe, tandis qu'une banque communique certaines 
+informations à un prestataire situé dans un autre pays. La loi malagasy encadre cette situation 
+par son article 20. Le RGPD prévoit, quant à lui, un régime spécifique aux articles 44 à 49, 
+fondé notamment sur les décisions d'adéquation, les garanties appropriées et certaines 
+dérogations. La comparaison révèle un enjeu juridique important : les transferts doivent être 
+organisés de manière à garantir un niveau de protection suffisant, même lorsque les données 
+franchissent les frontières.
+
+Chapitre II : Les applications pratiques de la protection des données à Madagascar
+Section 1 : Dans les établissements bancaires
+Les banques collectent et utilisent de nombreuses informations concernant leurs clients :
+• Identité et coordonnées ;
+• Numéro de compte ;
+• Revenus et profession ;
+• Historique des opérations ;
+• Informations relatives aux crédits ;
+• Documents d'identification ;
+• Informations nécessaires aux obligations de vigilance et de lutte contre le blanchiment.
+Ces données doivent être utilisées pour des finalités légitimes, protégées contre les accès non 
+autorisés et conservées selon les durées applicables. Il faut également distinguer les obligations 
+de confidentialité bancaire, les obligations de lutte contre le blanchiment et les obligations de 
+protection des données personnelles. Ces régimes peuvent s'appliquer simultanément, mais ils 
+ne poursuivent pas exactement les mêmes objectifs.
+Section 2 : Dans les établissements d'enseignement
+Les universités, écoles et instituts collectent des données relatives aux étudiants et aux 
+enseignants. Exemples :
+• Les dossiers d'inscription ;
+• Les résultats des examens ;
+• Les numéros de téléphone ;
+• Les adresses électroniques ;
+• Les dossiers administratifs ;
+• Les informations relatives aux absences.
+La diffusion publique d'une liste de résultats doit être organisée de manière à ne pas divulguer 
+inutilement des informations personnelles. Une université doit également limiter l'accès aux 
+dossiers aux personnes habilitées.
+Section 3 : Dans les entreprises et sur les réseaux sociaux
+Les entreprises utilisent les données personnelles pour la gestion des clients, la publicité, les 
+recrutements et les relations commerciales. Les réseaux sociaux, quant à eux, collectent des 
+informations relatives aux publications, aux interactions, aux préférences et parfois à la 
+localisation des utilisateurs.Une entreprise malagasy ne peut donc pas considérer qu'une 
+information est librement utilisable simplement parce qu'elle est disponible sur Internet. La 
+collecte et la réutilisation doivent respecter les règles applicables.
+
+CINQUIÈME PARTIE : CAS PRATIQUES ET APPLICATIONS
+Cas pratique 1 : Collecte excessive de données par une entreprise
+Une entreprise commerciale de Toliara demande à ses clients leur nom, leur numéro de 
+téléphone, leur adresse, leur situation matrimoniale et leurs informations médicales pour leur 
+vendre des produits alimentaires.
+Questions :
+1. L'entreprise peut-elle collecter toutes ces informations ?
+2. Quel principe juridique doit-elle respecter ?
+3. Quels sont les droits des clients ?
+Correction :
+L'entreprise doit déterminer une finalité légitime et ne collecter que les données nécessaires à 
+cette finalité. Les informations médicales et matrimoniales ne sont pas automatiquement 
+nécessaires à une vente de produits alimentaires.
+La collecte excessive peut donc contrevenir au principe de proportionnalité prévu par l'article 
+14 de la loi malagasy n° 2014-038 et au principe de minimisation du RGPD.
+Cas pratique 2 : Divulgation des données d'un client par une banque
+Un employé d'une banque transmet à une personne extérieure le relevé bancaire d'un client sans 
+autorisation ni justification légale.
+Questions :
+1. Quelle obligation a été violée ?
+2. Quelle responsabilité peut être engagée ?
+3. Quels moyens le client peut-il utiliser ?
+Correction :
+La situation peut constituer une violation de la confidentialité et de la sécurité des données 
+personnelles. Elle doit être examinée au regard de la loi n° 2014-038, des obligations 
+professionnelles et bancaires applicables et, selon les circonstances, des règles relatives à la 
+responsabilité civile ou pénale.
+Le client peut exercer les droits que lui reconnaît la législation et saisir les autorités 
+compétentes.
+Cas pratique 3 : Transfert des données vers l'étranger
+
+Une entreprise malagasy confie la gestion de ses fichiers clients à une société informatique 
+située dans un pays étranger.
+Questions :
+1. Le transfert est-il automatiquement autorisé ?
+2. Quelles vérifications doivent être effectuées ?
+3. Quel texte malagasy faut-il consulter ?
+Correction :
+Le transfert n'est pas automatiquement autorisé. L'entreprise doit vérifier les conditions posées 
+par l'article 20 de la loi n° 2014-038, notamment le niveau de protection offert par le pays 
+destinataire et les garanties éventuellement nécessaires.
+Si le RGPD est également applicable, il faut examiner les dispositions relatives aux transferts 
+internationaux, notamment ses articles 44 à 49.
+Conclusion générale
+La protection des données personnelles constitue aujourd'hui une branche importante du droit 
+du numérique, à la rencontre du droit des personnes, du droit des affaires, du droit bancaire et 
+du droit international.
+À Madagascar, la loi n° 2014-038 du 9 janvier 2015 fournit un cadre juridique spécifique. Elle 
+reconnaît le droit à la protection des données personnelles, fixe les principes de traitement, 
+organise les droits des personnes et institue la Commission Malagasy de l'Informatique et des 
+Libertés.
+Sur le plan comparatif, le RGPD européen permet d'approfondir ces mécanismes grâce à une 
+réglementation détaillée sur la responsabilité des acteurs, les bases juridiques du traitement, les 
+droits des personnes, la sécurité et les transferts internationaux.
+L'enjeu pour Madagascar consiste à assurer une protection effective des personnes tout en 
+permettant le développement du commerce électronique, des services bancaires numériques, de 
+l'administration électronique et des échanges économiques internationaux.
+
+Références juridiques essentielles à retenir
+Texte Dispositions importantes
+Loi malagasy n° 2014-038 du 9 
+janvier 2015
+Articles 1 à 6 : dispositions générales et champ 
+d'application
+Loi malagasy n° 2014-038 Articles 14 à 16 : principes, sécurité et sous-traitance
+Loi malagasy n° 2014-038 Articles 20 à 23 : transferts et droits des personnes
+Loi malagasy n° 2014-038 Articles 28 et suivants : CMIL
+Loi malagasy n° 2014-038 Articles 43 à 51 : formalités et délégué à la protection 
+des données
+RGPD, règlement UE 2016/679 Articles 3 à 6 : champ d'application et licéité
+RGPD Article 5 : principes fondamentaux
+RGPD Articles 12 à 22 : droits des personnes
+RGPD Articles 24 à 32 : responsabilité et sécurité
+RGPD Articles 44 à 49 : transferts internationaux
+Sources juridiques consultables :
+• Texte malagasy : Loi n° 2014-038 – Unité de Gouvernance Digitale.
+• Texte européen : RGPD – texte officiel sur EUR-Lex.
+• Convention 108 : Conseil de l'Europe – état des signatures et ratifications.
+• Éléments sur l'évolution institutionnelle de la CMIL : Fiche juridique sur la loi malagasy 
+et ses textes d'application.
+Questions de révision.
+1. Qu'est-ce qu'une donnée à caractère personnel ?
+2. Quelle est la différence entre un responsable du traitement et un sous-traitant ?
+3. Quels sont les principaux principes de l'article 14 de la loi malagasy n° 2014-038 ?
+4. Quel est le rôle de la CMIL ?
+5. Pourquoi le consentement n'est-il pas l'unique base juridique du traitement selon le 
+RGPD ?
+6. Quelle est la différence entre le droit d'accès et le droit à l'effacement ?
+7. Pourquoi les transferts internationaux de données sont-ils encadrés ?
+8. En quoi le RGPD peut-il servir de référence comparative pour Madagascar ?
