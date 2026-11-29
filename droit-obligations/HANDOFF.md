@@ -79,7 +79,8 @@ commit, `git push -u origin main`. Le message « push negotiation failed » est 
 - [x] Cours 1, fin (pages 34 à 43, `content/cours1_f.py`) : cas pratiques 1 à 4 (p.34-37), questions de cours (p.38), vrai/faux (p.39), notions + tableau récapitulatif (p.40), 3 schémas + 4 questions (p.41), textes à connaître (p.42), conclusion (p.43). **Cours 1 terminé.**
 - [x] Cours 2, intro + 1re partie (pages 44 à 51, `content/cours2_a.py`, avec `title_page()` réutilisable pour chaque nouveau cours)
 - [x] Cours 2, 2e partie (pages 52 à 58, `content/cours2_b.py`) : actes de commerce, catégories, civil/commercial, schéma n° 3, qualité de commerçant, obligations, fiche
-- [ ] Cours 2, suite : **reprendre à « TROISIÈME PARTIE : LE FONDS DE COMMERCE »** (ligne ~1240). Prochain module : `content/cours2_c.py` (pages à partir de p.59).
+- [x] Cours 2, 3e partie (pages 59 à 63, `content/cours2_c.py`) : fonds de commerce, éléments, schéma n° 4, exploitation, cession, précautions, nantissement, cas pratique
+- [ ] Cours 2, suite : **reprendre à « QUATRIÈME PARTIE : LA CONCURRENCE »** (ligne ~1330). Prochain module : `content/cours2_d.py` (pages à partir de p.64).
 - [ ] Cours 3, 4, 5
 - [ ] Assemblage final et contrôle visuel de toutes les pages
 
@@ -93,3 +94,4 @@ commit, `git push -u origin main`. Le message « push negotiation failed » est 
 - Pages 34-43 (cas pratiques, exercices, synthèse, textes, conclusion) dans `content/cours1_f.py` ; cours 1 terminé ; PDF complet : 43 pages.
 - Pages 44-51 (cours 2 : titre, introduction, histoire, sources, schémas 1 et 2) dans `content/cours2_a.py` ; PDF complet : 51 pages.
 - Pages 52-58 (actes de commerce, qualité de commerçant) dans `content/cours2_b.py` ; PDF complet : 58 pages.
+- Pages 59-63 (fonds de commerce) dans `content/cours2_c.py` ; PDF complet : 63 pages.
