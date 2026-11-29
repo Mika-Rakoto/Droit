@@ -77,7 +77,8 @@ commit, `git push -u origin main`. Le message « push negotiation failed » est 
 - [x] Cours 1, 3e partie (contrats d'affaires), pages 21 à 26 dans `content/cours1_d.py` : vente (p.21), fourniture + bail (p.22), prestation + mandat (p.23), transport + sous-traitance (p.24), société + tableau comparatif (p.25), fiche « À retenir » (p.26)
 - [x] Cours 1, 4e et 5e parties, pages 27 à 33 dans `content/cours1_e.py` : clauses 1-4 (p.27), 5-8 (p.28), 9-12 (p.29), rédiger un contrat + schéma n° 2 (p.30), effets du contrat (p.31), inexécution (p.32), schéma n° 3 (p.33)
 - [x] Cours 1, fin (pages 34 à 43, `content/cours1_f.py`) : cas pratiques 1 à 4 (p.34-37), questions de cours (p.38), vrai/faux (p.39), notions + tableau récapitulatif (p.40), 3 schémas + 4 questions (p.41), textes à connaître (p.42), conclusion (p.43). **Cours 1 terminé.**
-- [ ] Cours 2 (droit commercial malgache) : **reprendre à la ligne ~868** (« COURS DE DROIT COMMERCIAL MALGACHE »). Prochain module : `content/cours2_a.py` (pages à partir de p.44). Commencer par une page de titre du cours 2.
+- [x] Cours 2, intro + 1re partie (pages 44 à 51, `content/cours2_a.py`, avec `title_page()` réutilisable pour chaque nouveau cours)
+- [ ] Cours 2, suite : **reprendre à « DEUXIÈME PARTIE : LES ACTES DE COMMERCE ET LA QUALITÉ DE COMMERÇANT »** (ligne ~1078). Prochain module : `content/cours2_b.py` (pages à partir de p.52).
 - [ ] Cours 3, 4, 5
 - [ ] Assemblage final et contrôle visuel de toutes les pages
 
@@ -89,3 +90,4 @@ commit, `git push -u origin main`. Le message « push negotiation failed » est 
 - Pages 21-26 (3e partie : contrats d'affaires + fiche à retenir) dans `content/cours1_d.py` ; helper local `_box` ; PDF complet : 26 pages.
 - Pages 27-33 (clauses, rédaction, effets, inexécution, schémas 2 et 3) dans `content/cours1_e.py` ; helpers `_clause` et `_vflow` ; PDF complet : 33 pages.
 - Pages 34-43 (cas pratiques, exercices, synthèse, textes, conclusion) dans `content/cours1_f.py` ; cours 1 terminé ; PDF complet : 43 pages.
+- Pages 44-51 (cours 2 : titre, introduction, histoire, sources, schémas 1 et 2) dans `content/cours2_a.py` ; PDF complet : 51 pages.
